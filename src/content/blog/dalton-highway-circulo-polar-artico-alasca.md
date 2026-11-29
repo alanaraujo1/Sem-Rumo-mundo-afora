@@ -1,9 +1,10 @@
 ---
 title: 'Dalton Highway e Círculo Polar Ártico: como é dirigir até a milha 115 no Alasca'
 seoTitle: 'Dalton Highway até o Círculo Polar Ártico no Alasca'
-description: 'Como é dirigir a Dalton Highway até o Círculo Polar Ártico: Elliott Highway, rio Yukon, oleoduto, Finger Mountain, combustível, pernoite e regras da BLM.'
+description: 'Dalton Highway até o Círculo Polar Ártico: de Fairbanks por Livengood, cascalho, combustível, Finger Mountain, onde dormir e o que as locadoras permitem.'
 category: 'Destinos'
 pubDate: 2026-11-25
+updatedDate: 2026-11-29
 author: 'Alan Primo'
 cover: '../../assets/blog/dalton-highway/placa-circulo-polar-artico-entardecer.webp'
 coverAlt: 'Placa do Círculo Polar Ártico com um grande globo azul e verde pintado entre pilares de madeira, com neve no chão e o céu do entardecer ao fundo, na milha 115 da Dalton Highway'
@@ -60,6 +61,37 @@ Até hoje, a Dalton segue lado a lado com o Oleoduto Trans-Alasca, que leva o pe
 
 **Combustível na estrada:** na ponte do Yukon, na milha 56, em Coldfoot, na milha 175, e depois só em Deadhorse, no fim da estrada. Encha o tanque em Fairbanks antes de sair.
 :::
+
+## Nossa passagem, hora a hora
+
+Fizemos a Dalton em 8 e 9 de maio de 2025, de motorhome, até a placa do Círculo Polar e de volta. Os horários abaixo vêm das nossas fotos:
+
+| Quando | Onde | O que aconteceu |
+|---|---|---|
+| 8/5, 9h41 | Chena Hot Springs Road, a leste de Fairbanks | Saída depois da noite na estrada das termas |
+| 8/5, 18h07 | Início da Dalton, no fim da Elliott Highway | Placa de boas-vindas e painel sobre a estrada |
+| 8/5, 19h06 | Primeiras milhas da Dalton | Colinas cobertas de abetos e as primeiras subidas da estrada |
+| 8/5, 21h47 a 22h22 | Finger Mountain, milha 98 | Trilha curta na tundra e o sol tocando as colinas |
+| 8/5, 23h18 | Arctic Circle Wayside, milha 115 | Placa do Círculo Polar e pernoite no estacionamento |
+| 9/5, 9h56 | Arctic Circle Wayside | Fotos da placa com o céu azul, antes da volta |
+| 9/5, 12h30 a 15h | Ponte do rio Yukon, milha 56 | Parada longa com o rio ainda congelado |
+| 9/5, noite | Fairbanks | Volta à cidade para dormir |
+
+Somando a ida e a volta desde Fairbanks, foram cerca de 600 km em pouco mais de um dia, a maior parte sem sinal de celular.
+
+## De Fairbanks a Livengood: a Elliott Highway
+
+A Dalton não começa em Fairbanks. Primeiro, você sobe a Elliott Highway, que sai da região de Fox, ao norte da cidade, e corre por colinas de floresta até o entroncamento com a Dalton, perto da milha 73. Segundo o guia The MILEPOST, esse trecho de 73,1 milhas é todo asfaltado e está em condição razoável a boa. O cascalho só aparece depois, já na Dalton, alternado com trechos pavimentados.
+
+Livengood, na milha 71, é pouco mais do que um nome no mapa: um povoado a uns 3 km da estrada, sem serviços, com uma estação de manutenção. Não há posto em Livengood. Segundo a Wikipedia, o sinal de celular acaba ao norte de Wickersham Dome, ainda na Elliott, bem antes da Dalton. Por isso, tudo o que depende de internet, como mapas e o contato com a família, precisa ser resolvido em Fairbanks.
+
+Para nós, a Elliott foi o trecho tranquilo do dia: asfalto, colinas de floresta e ainda neve nas encostas em maio. A atenção de verdade começa na placa da Dalton.
+
+## A conta do combustível
+
+O ponto mais crítico da logística é o combustível. Saindo de Fairbanks, há posto na ponte do rio Yukon, a cerca de 203 km, e o próximo só em Coldfoot, na milha 175. Para quem vai só até o Círculo Polar e volta, como nós, a ida e volta desde Fairbanks soma cerca de 370 milhas, ou 595 km.
+
+Um motorhome classe C como o nosso faz em geral de 8 a 10 milhas por galão, como explicamos no [guia de custos do Alasca](/blog/quanto-custa-viajar-para-o-alasca/). A ida e volta ao Círculo Polar consome, então, de 37 a 46 galões, de 140 a 175 litros. Antes de sair, compare essa conta com a capacidade do tanque do seu veículo, que está no manual ou no contrato da locadora. Se ela não cobrir a viagem inteira com folga, abasteça na ponte do Yukon na ida e na volta.
 
 ## Dia 1: de Fairbanks ao Círculo Polar Ártico
 
@@ -201,6 +233,10 @@ Na ponte do rio Yukon, na milha 56, em Coldfoot, na milha 175, e em Deadhorse, n
 
 No Arctic Circle Campground, da BLM, cerca de 1 km depois da placa: 19 vagas, sem água, US$ 12 por noite, por ordem de chegada. Há placas proibindo o pernoite na área do monumento. No começo de maio, quando fomos, o acesso ao camping estava fechado pela neve.
 
+### A Elliott Highway é asfaltada?
+
+Sim, até o entroncamento com a Dalton, perto da milha 73, segundo o guia The MILEPOST. O cascalho começa na própria Dalton, alternado com trechos asfaltados. Livengood, na milha 71, não tem posto nem serviços.
+
 ### Motorhome alugado pode ir à Dalton Highway?
 
 Depende do contrato. A maioria das locadoras do Alasca restringe estradas não pavimentadas ou exige autorização específica, e danos no cascalho costumam ficar fora do seguro. Confira por escrito antes de subir além de Livengood.
@@ -220,3 +256,7 @@ Depende do contrato. A maioria das locadoras do Alasca restringe estradas não p
 - [Fraserway: termos e condições do aluguel](https://rent.fraserway.com/rent-terms-conditions.html)
 - [Cruise America: pernoite fora de camping no Alasca](https://www.cruiseamerica.com/trip-inspiration/boondocking-in-alaska)
 - [Just a Little Further: dicas para dirigir a Dalton Highway](https://justalittlefurther.com/just-a-little-further/2023/8/26/sljynf0k0g7ekonbc8mkalad91eapf)
+- [The MILEPOST: Elliott Highway](https://themilepost.com/routes/elliott-highway/)
+- [BLM: guia das Steese e Elliott Highways](https://www.blm.gov/sites/default/files/docs/2021-09/Alaska_SteeseElliottHwys_Brochure.pdf)
+- [Wikipedia: Elliott Highway](https://en.wikipedia.org/wiki/Elliott_Highway)
+- [Lonely Planet: Elliott Highway](https://www.lonelyplanet.com/usa/fairbanks-region/in-location/sights/85170a02-8e76-45f1-a72a-20f90fbda286/a/nar/85170a02-8e76-45f1-a72a-20f90fbda286/1327178)

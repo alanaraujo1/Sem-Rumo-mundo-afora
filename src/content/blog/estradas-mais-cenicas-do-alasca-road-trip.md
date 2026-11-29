@@ -203,7 +203,7 @@ Depende do gosto, mas, na nossa viagem, o dia mais bonito de estrada foi na Tok 
 
 ### Dá para dirigir a Dalton Highway com carro ou motorhome alugado?
 
-Depende do contrato. A maioria das locadoras do Alasca restringe estradas não pavimentadas ou exige autorização específica, e algumas proíbem a Dalton ou parte dela. Confira por escrito antes de reservar.
+Depende do contrato de cada locadora, e algumas proíbem a Dalton ou parte dela. Como foi a nossa ida de motorhome e o que conferir antes estão no [guia da Dalton Highway](/blog/dalton-highway-circulo-polar-artico-alasca/).
 
 ### As estradas do Alasca são asfaltadas?
 

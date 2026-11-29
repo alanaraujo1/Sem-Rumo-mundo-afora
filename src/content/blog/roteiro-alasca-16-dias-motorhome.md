@@ -374,13 +374,9 @@ Para nós, foi. Maio tem dias muito longos, estradas vazias e a Denali Park Road
 
 Depende das nuvens. No dia em que estivemos no parque, o pico ficou encoberto. Em maio, a Denali Park Road costuma ficar aberta a carros particulares até Teklanika, na milha 30, até o começo dos ônibus. A partir de 20 de maio, o acesso de carro fica restrito até Savage River.
 
-### Qualquer locadora permite dirigir na Dalton Highway?
+### Dá para levar o motorhome à Dalton Highway?
 
-Não necessariamente. Os contratos padrão da maioria das locadoras do Alasca restringem estradas não pavimentadas ou exigem autorização específica, e danos no cascalho costumam ficar fora da cobertura do seguro. Confira por escrito as cláusulas do contrato antes de seguir além de Livengood, onde começa a Dalton.
-
-### Onde dormir no Círculo Polar Ártico?
-
-No Arctic Circle Campground, da BLM, cerca de 1 km depois da placa, por uma estrada lateral. Ele tem 19 vagas, sem água, custa US$ 12 por noite e funciona por ordem de chegada. Há placas proibindo o pernoite na área do monumento. No começo de maio, quando fomos, o acesso ao camping estava fechado pela neve e acabamos dormindo no estacionamento da placa; com o acesso aberto, o camping é o lugar certo.
+Nós levamos, até o Círculo Polar Ártico, mas cada contrato tem as suas regras para estradas de cascalho. As cláusulas das locadoras, o combustível e onde dormir perto da placa estão no [guia da Dalton Highway](/blog/dalton-highway-circulo-polar-artico-alasca/).
 
 ## Fontes consultadas
 

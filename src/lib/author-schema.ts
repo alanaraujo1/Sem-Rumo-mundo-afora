@@ -18,7 +18,7 @@ export async function authorPerson(site: URL, { full = false } = {}) {
     sameAs: [INSTAGRAM.author.url],
     ...(full && {
       description: AUTHOR_BIO,
-      knowsAbout: ['Viagens', 'Expedições', 'Turismo de natureza', 'Ecoturismo', 'Fotografia de viagem', 'Fotografia documental'],
+      knowsAbout: ['Viagens', 'Expedições', 'Turismo de natureza', 'Ecoturismo', 'Fotografia de viagem', 'Fotografia documental', 'Produção audiovisual', 'Edição de vídeo', 'Viagens de motorhome'],
     }),
   };
 }
