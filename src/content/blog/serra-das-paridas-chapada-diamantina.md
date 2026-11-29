@@ -38,15 +38,21 @@ draft: false
 
 A Serra das Paridas guarda um dos conjuntos de pinturas rupestres mais impressionantes da Chapada Diamantina: só na área aberta à visitação, são mais de mil pinturas em paredões e abrigos de arenito. A visita é curta e leve, sempre com guia, e combina muito bem com a Cachoeira do Mosquito no mesmo dia.
 
-Este guia explica o que é o complexo, como funciona a visita e como encaixá-la no roteiro. Para planejar o restante da viagem, veja o [guia de Lençóis](/blog/o-que-fazer-em-lencois-chapada-diamantina/) e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações foram pesquisadas em novembro de 2026.** Taxas e regras mudam, por isso confirme antes de ir.
+Este guia explica o que é o complexo, como funciona a visita e como encaixá-la no roteiro. Para planejar o restante da viagem, veja o [guia de Lençóis](/blog/o-que-fazer-em-lencois-chapada-diamantina/) e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações práticas foram pesquisadas em novembro de 2026.** Taxas e regras mudam, por isso confirme antes de ir.
+
+## Minha visita às pinturas
+
+Foi a primeira parada da minha viagem pela Chapada Diamantina, em 25 de maio de 2026, logo depois do almoço, num dia nublado. As fotos vão das 13h17 às 13h49: pouco mais de meia hora no sítio aberto à visitação, de abrigo em abrigo pela trilha cercada de madeira, entre paredões de arenito.
+
+Nas minhas fotos, predominam os vermelhos e os amarelos. Há figuras humanas estilizadas, como uma de braços e pernas abertos, sequências de figuras lado a lado, arcos e grafismos geométricos em zigue-zague e em grade. Em vários painéis, uma pintura se sobrepõe a outra, sinal de que o mesmo paredão foi pintado em momentos diferentes. Do alto da trilha, um dos mirantes abre a vista para os paredões e a mata da serra.
 
 ## O que é o Complexo Serra das Paridas
 
-O complexo fica na zona rural de Lençóis, na região de Tanquinho, e reúne 18 sítios arqueológicos, dos quais só uma parte está aberta ao público. As pinturas foram encontradas em 2005, depois de um incêndio na vegetação, por catadores de mangaba. O proprietário da área chamou o arqueólogo Carlos Etchevarne, da UFBA, que confirmou a importância do achado, e o sítio passou a receber visitantes por volta de 2008.
+O complexo fica na zona rural de Lençóis, na serra que divide o município com Wagner. Segundo o site oficial, são quatro concentrações de arte rupestre, chamadas Serra das Paridas I a IV, e só uma está aberta à visitação: o setor I, que reúne a maior quantidade e variedade de pinturas, mais de mil. As pinturas vieram a público em 2005. O site do complexo credita a redescoberta ao professor Idenor Borges e ao guia Renato Hayne; outras fontes contam que tudo começou depois de um incêndio na vegetação, com catadores de mangaba. O arqueólogo Carlos Etchevarne, da UFBA, estudou o sítio, que passou a receber visitantes por volta de 2008.
 
 ### As pinturas
 
-As pinturas foram feitas com pigmentos minerais, em tons de vermelho, amarelo, preto e branco. Os vermelhos e amarelos da arte rupestre costumam vir de óxidos de ferro. Os temas incluem figuras humanas, animais e muitos grafismos geométricos. A ocupação humana da área é estimada em pelo menos 8 mil anos, mas a idade exata das pinturas ainda é discutida pelos pesquisadores.
+As pinturas foram feitas com pigmentos minerais. Segundo o texto de Carlos Etchevarne publicado no site do complexo, o branco vem da gipsita, o amarelo da limonita, os vermelhos da hematita e o preto do óxido de manganês. Os temas incluem figuras humanas, animais e muitos grafismos geométricos. Restos de fogueiras num abrigo do setor I foram datados por carbono-14 em cerca de 8.100 anos, o que mostra a antiguidade da ocupação humana; a idade exata das pinturas, porém, ainda é discutida pelos pesquisadores.
 
 ![Figura humana estilizada pintada em vermelho-escuro sobre o arenito da Serra das Paridas, com braços e pernas abertos e cabeça arredondada](../../assets/blog/serra-das-paridas/serra-das-paridas-figura-humana-estilizada.jpg "4/3 50%,40% | Figura humana estilizada, pintada em vermelho. Foto: Alan Primo")
 
@@ -81,38 +87,73 @@ Entre os abrigos, a trilha chega a mirantes naturais com vista para a serra, um 
 ![Abrigo sob grande paredão de arenito na Serra das Paridas, com painel informativo no chão de areia e vegetação ao lado sob céu nublado](../../assets/blog/serra-das-paridas/serra-das-paridas-paredao-arenito-chapada-diamantina.jpg "wide 16/9 50%,55% | Paredão de arenito e painel informativo na área de visitação. Foto: Alan Primo")
 
 :::alerta
-A visita não pode ser feita por conta própria. É obrigatório contratar um guia credenciado ou uma agência e comprar o voucher com antecedência em Lençóis, antes de seguir para o complexo. Os valores mais recentes do site oficial são de R$ 60 por pessoa de taxa de visitação, além do guia do parque. Ajude a preservar o sítio: não toque nas rochas nem nas pinturas, não use flash perto dos pigmentos e siga só as trilhas e passarelas demarcadas.
+A visita não pode ser feita por conta própria: o acompanhamento de um guia é obrigatório. Você pode ir com um guia credenciado ou com uma agência de Lençóis, ou contratar o guia oferecido pelo próprio complexo. Ajude a preservar o sítio: não toque nas rochas nem nas pinturas, não use flash perto dos pigmentos e siga só as trilhas e passarelas demarcadas.
 :::
 
 ![Grandes blocos de arenito arredondados empilhados num abrigo da Serra das Paridas, com pinturas em vermelho e amarelo no centro da parede](../../assets/blog/serra-das-paridas/serra-das-paridas-abrigo-blocos-arenito.jpg "4/3 50%,55% | Pinturas entre os blocos de arenito de um abrigo. Foto: Alan Primo")
 
+## Valores, horário e regras
+
+| Item | Referência (site oficial) |
+|---|---|
+| Horário | Todos os dias, das 8h às 18h |
+| Taxa de visitação | R$ 60 por pessoa |
+| Guia do complexo | R$ 60 para grupos de até 5 pessoas; R$ 12 por pessoa em grupos a partir de 6 |
+| Trilha | Cerca de 300 metros, com visita de 40 minutos a 3 horas |
+| Contato | WhatsApp (75) 99963-1269 |
+
+Os valores não têm data no site, cujo rodapé é de 2025. Confirme pelo WhatsApp antes de ir, principalmente se for sem agência.
+
+## O que levar e como aproveitar
+
+- **Chapéu, protetor solar e água.** Entre os abrigos, a trilha passa por trechos abertos, sob sol forte no meio do dia.
+- **Calçado fechado e confortável.** A caminhada é leve, mas o chão é de terra e pedra.
+- **Paciência para ouvir o guia.** É ele quem mostra onde estão as figuras e conta as hipóteses sobre cada painel; quanto mais perguntas, mais longa e rica fica a visita.
+- **Celular ou câmera sem flash.** A luz natural dos abrigos basta, e o flash é desaconselhado perto dos pigmentos.
+
+Se puder escolher o horário, prefira o meio da manhã ou o meio da tarde: com o sol mais baixo, os paredões ficam menos ofuscados e as cores aparecem melhor. No dia em que fui, o céu nublado ajudou: a luz difusa deixou as cores uniformes nos paredões, sem sombras duras.
+
+## Quanto tempo reservar
+
+A visita em si é curta: eu passei pouco mais de meia hora no sítio, e o site do complexo fala em 40 minutos a três horas, conforme o ritmo e o interesse do grupo. Mas, contando a ida e a volta desde Lençóis, com o trecho de estrada de terra, reserve pelo menos meio período. Se quiser fotografar cada painel com calma e ouvir todas as explicações do guia, fique mais tempo: as pinturas mudam bastante de um abrigo para outro, e algumas só aparecem quando você se aproxima do paredão.
+
 ## Como chegar e roteiro combinado
 
-O complexo fica a cerca de 35 a 40 km de Lençóis, ao norte da cidade. O acesso é pela BR-242, com um trecho final em estrada de terra. Funciona todos os dias, das 8h às 18h, segundo o site oficial.
+O complexo fica a cerca de 35 a 40 km de Lençóis, ao norte da cidade. O acesso é pela BR-242, com um trecho final em estrada de terra. Sem carro, o jeito mais simples é ir com agência, que inclui o transporte.
 
 :::logistica
-Combine a Serra das Paridas com a [Cachoeira do Mosquito](/blog/cachoeira-do-mosquito-chapada-diamantina/) no mesmo dia. As duas ficam na mesma região, ao norte de Lençóis, e as agências costumam vender o passeio combinado, com transporte e guia. Pela manhã, as pinturas; à tarde, a trilha e o banho no poço da cachoeira.
+A Serra das Paridas e a [Cachoeira do Mosquito](/blog/cachoeira-do-mosquito-chapada-diamantina/) ficam na mesma região, ao norte de Lençóis, e as agências costumam vender o passeio combinado: as pinturas pela manhã e a trilha com banho no poço da cachoeira à tarde. Eu fiz os dois em dias seguidos: as pinturas em 25 de maio e o Mosquito no dia 26, que terminei com o pôr do sol no [Morro do Pai Inácio](/blog/morro-do-pai-inacio-chapada-diamantina/).
 :::
 
 ## Perguntas frequentes
 
 ### Precisa de guia para visitar a Serra das Paridas?
 
-Sim. O guia é obrigatório, e o voucher deve ser comprado com antecedência em Lençóis, com agência ou guia credenciado.
+Sim. O acompanhamento de um guia é obrigatório. Você pode ir com guia credenciado ou agência de Lençóis, ou contratar o guia do próprio complexo.
 
 ### Quanto custa a visita?
 
-O site oficial informa taxa de visitação de R$ 60 por pessoa. O guia do parque custa R$ 60 para grupos de até cinco pessoas, ou R$ 12 por pessoa em grupos a partir de seis. Pacotes de agência costumam incluir transporte e a Cachoeira do Mosquito.
+O site oficial informa taxa de visitação de R$ 60 por pessoa. O guia do complexo custa R$ 60 para grupos de até cinco pessoas, ou R$ 12 por pessoa em grupos a partir de seis. Pacotes de agência costumam incluir transporte e a Cachoeira do Mosquito.
 
 ### A trilha é difícil?
 
 Não. São cerca de 300 metros de caminhada leve, com tempo total de visita entre 40 minutos e três horas.
+
+### Quantos anos têm as pinturas?
+
+Fogueiras encontradas num dos abrigos foram datadas em cerca de 8.100 anos. A idade exata das pinturas ainda é estudada pelos arqueólogos.
+
+### Dá para fazer a Serra das Paridas e a Cachoeira do Mosquito no mesmo dia?
+
+Sim. As duas ficam ao norte de Lençóis, e as agências vendem o roteiro combinado. Eu fiz em dias seguidos, mas cabem no mesmo dia.
 
 ## Fontes consultadas
 
 Acesso em novembro de 2026.
 
 - [Serra das Paridas: site oficial do complexo arqueológico](https://www.serradasparidas.com.br/)
+- [Serra das Paridas: o complexo, por Carlos Etchevarne](https://www.serradasparidas.com.br/about-1)
+- [Serra das Paridas: curiosidades](https://www.serradasparidas.com.br/curiosidades)
 - [Guia Chapada Diamantina: pinturas rupestres da Chapada Diamantina](https://www.guiachapadadiamantina.com.br/uma-arte-milenar/)
 - [Guia Chapada Diamantina: complexo arqueológico de Lençóis](https://www.guiachapadadiamantina.com.br/complexo-arqueologico-de-lencois-convida-a-viajar-pela-pre-historia/)
 - [Wikipédia: Serra das Paridas](https://pt.wikipedia.org/wiki/Serra_das_Paridas)

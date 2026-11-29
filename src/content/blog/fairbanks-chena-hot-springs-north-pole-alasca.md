@@ -38,7 +38,7 @@ draft: false
 
 Fairbanks foi a nossa base no interior do Alasca, antes e depois da Dalton Highway. Chegamos do Denali na madrugada de 7 de maio de 2025, dormimos no camping de Chena Lakes, passamos a noite seguinte no lago termal do Chena Hot Springs e voltamos à cidade no dia 10, depois do Círculo Polar, para o Pioneer Park e a Santa Claus House, em North Pole, antes de seguir para Tok e Valdez.
 
-Este guia reúne o que fazer em Fairbanks e arredores em maio, como funciona o Chena Hot Springs, onde dormir de motorhome ou de carro e o que esperar da luz e do clima. A viagem completa está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/). Os vizinhos ficam no [guia do Denali em maio](/blog/denali-national-park-em-maio-alasca/), ao sul, e no [guia da Dalton Highway e do Círculo Polar Ártico](/blog/dalton-highway-circulo-polar-artico-alasca/), ao norte. **As informações práticas foram pesquisadas em novembro de 2026.** Horários, preços e regras mudam a cada temporada, por isso confirme tudo antes de ir. As fontes estão no fim do artigo.
+Este guia reúne o que fazer em Fairbanks e arredores em maio, como funciona o Chena Hot Springs, onde dormir de motorhome ou de carro e o que esperar da luz e do clima. A viagem completa está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/). Os vizinhos ficam no [guia do Denali em maio](/blog/denali-national-park-em-maio-alasca/), ao sul, e no [guia da Dalton Highway e do Círculo Polar Ártico](/blog/dalton-highway-circulo-polar-artico-alasca/), ao norte. As fontes estão no fim do artigo.
 
 ## Fairbanks em maio: luz quase o dia inteiro
 

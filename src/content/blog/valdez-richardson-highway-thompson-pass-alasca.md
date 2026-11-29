@@ -40,7 +40,7 @@ draft: false
 
 Foram três dias de estrada entre Fairbanks e o litoral do Prince William Sound, de 10 a 12 de maio de 2025, logo depois de voltarmos da [Dalton Highway e do Círculo Polar Ártico](/blog/dalton-highway-circulo-polar-artico-alasca/). Saímos de Fairbanks pela Richardson Highway, pegamos a Alaska Highway até Tok e dormimos na Tok Cut-Off. No dia seguinte, o mais bonito de estrada da viagem, passamos por lagos congelados, vimos os vulcões Wrangell no horizonte, cruzamos o Thompson Pass ainda coberto de neve, paramos no Worthington Glacier e descemos o Keystone Canyon, entre cachoeiras, até Valdez.
 
-Este guia reúne o trajeto trecho a trecho, as condições do Thompson Pass em maio, o que ver no Worthington Glacier e no Keystone Canyon, o que fazer em Valdez e onde dormir. A viagem completa está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/), e a parte prática do veículo, no [guia de viagem de motorhome no Alasca](/blog/viajar-de-motorhome-no-alasca/). **As informações práticas foram pesquisadas em novembro de 2026.** Condições de estrada e serviços mudam a cada temporada, por isso confirme tudo antes de ir. As fontes estão no fim do artigo.
+Este guia reúne o trajeto trecho a trecho, as condições do Thompson Pass em maio, o que ver no Worthington Glacier e no Keystone Canyon, o que fazer em Valdez e onde dormir. A viagem completa está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/), e a parte prática do veículo, no [guia de viagem de motorhome no Alasca](/blog/viajar-de-motorhome-no-alasca/). As fontes estão no fim do artigo.
 
 ## O trajeto trecho a trecho
 

@@ -40,7 +40,7 @@ draft: false
 
 Quinze dias de carro, duas fronteiras e quatro bases: foi assim que percorremos a Patagônia chilena e argentina em outubro de 2026, entre Punta Arenas, Puerto Natales, El Calafate e El Chaltén. O circuito tem forma de "U" e passa pelo Parque Nacional Torres del Paine, pelo Glaciar Perito Moreno, pelo maciço do Fitz Roy e pelos pinguins do Estreito de Magalhães.
 
-Este guia é o ponto de partida do nosso conteúdo sobre a Patagônia. Ele reúne a divisão das noites, a lógica da ordem das cidades, o aluguel do carro com autorização para cruzar a fronteira e o que fizemos em cada base, dia a dia. **As informações práticas foram pesquisadas em novembro de 2026.** Regras de parques, tarifas e condições das estradas mudam com frequência, por isso confirme tudo antes de viajar. As fontes estão no fim do artigo.
+Este guia é o ponto de partida do nosso conteúdo sobre a Patagônia. Ele reúne a divisão das noites, a lógica da ordem das cidades, o aluguel do carro com autorização para cruzar a fronteira e o que fizemos em cada base, dia a dia. As fontes estão no fim do artigo.
 
 ## Resumo do roteiro
 

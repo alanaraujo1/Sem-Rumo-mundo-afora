@@ -40,7 +40,7 @@ draft: false
 
 El Chaltén foi a terceira base da nossa viagem de carro pela Patagônia: quatro noites, de 22 a 26 de outubro de 2026. A vila fica aos pés do Cerro Fitz Roy e do Cerro Torre, e as trilhas mais famosas começam na própria rua, sem traslado. Em quatro noites, fizemos duas trilhas de dia inteiro, a da Laguna Torre e a do Fitz Roy até a Laguna Capri, e um dia de carro pela estrada de rípio até o Lago del Desierto.
 
-Este guia mostra a logística e o que fizemos em cada dia. A parada anterior foi [El Calafate e o Glaciar Perito Moreno](/blog/o-que-fazer-em-el-calafate-glaciar-perito-moreno/), e a viagem completa está no [roteiro de 15 dias pela Patagônia chilena e argentina](/blog/roteiro-patagonia-chilena-e-argentina/). **As informações práticas foram pesquisadas em novembro de 2026.** Tarifas e regras do parque e da vila mudam a cada temporada, por isso confirme antes de ir. As fontes estão no fim do artigo.
+Este guia mostra a logística e o que fizemos em cada dia. A parada anterior foi [El Calafate e o Glaciar Perito Moreno](/blog/o-que-fazer-em-el-calafate-glaciar-perito-moreno/), e a viagem completa está no [roteiro de 15 dias pela Patagônia chilena e argentina](/blog/roteiro-patagonia-chilena-e-argentina/). As fontes estão no fim do artigo.
 
 ## Resumo dos 4 dias
 

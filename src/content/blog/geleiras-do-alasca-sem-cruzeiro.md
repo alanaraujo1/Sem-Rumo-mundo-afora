@@ -38,7 +38,7 @@ draft: false
 
 Muita gente acha que, para ver geleiras no Alasca, é preciso fazer um cruzeiro. Não é. Algumas das geleiras mais impressionantes do estado ficam a poucos minutos das rodovias principais, com estacionamento, trilhas curtas e mirantes, e boa parte delas pode ser vista sem pagar nada. Num motorhome, em três dias de estrada, passamos por quatro: a Worthington, quase à beira da Richardson Highway; a Matanuska, que desce até perto da Glenn Highway; a Exit Glacier, no Parque Nacional Kenai Fjords, perto de Seward; e o vale do Portage, a caminho de Whittier.
 
-Este guia reúne como chegar a cada uma, o que dá para ver sem guia, o que é pago, as trilhas, o que esperar em maio e os cuidados de segurança perto do gelo. O roteiro completo da viagem está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/). **As informações práticas foram pesquisadas em novembro de 2026.** Acessos e preços mudam a cada temporada, por isso confirme tudo antes de ir. As fontes estão no fim do artigo.
+Este guia reúne como chegar a cada uma, o que dá para ver sem guia, o que é pago, as trilhas, o que esperar em maio e os cuidados de segurança perto do gelo. O roteiro completo da viagem está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/). As fontes estão no fim do artigo.
 
 ## As 4 geleiras em resumo
 

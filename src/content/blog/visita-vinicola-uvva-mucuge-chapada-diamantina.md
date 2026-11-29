@@ -40,9 +40,15 @@ A Vinícola UVVA mostrou que a Chapada Diamantina também é terra de vinho. A c
 
 Este guia conta como é a visita e o almoço e o que você precisa saber para reservar. Para encaixar a vinícola no roteiro, veja também o [guia de Mucugê](/blog/o-que-fazer-em-mucuge-chapada-diamantina/) e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). As outras vinícolas da Bahia, como a Vaz, em Morro do Chapéu, estão no guia de [enoturismo na Bahia](/blog/enoturismo-na-bahia-vinicolas/). **As informações foram pesquisadas em novembro de 2026.** Preços, horários e regras mudam, por isso confirme no site oficial antes de ir.
 
+## Como foi a minha tarde na UVVA
+
+Fui à UVVA em 30 de maio de 2026, um sábado nublado, e fiquei pouco mais de três horas. As fotos contam a ordem da visita: às 14h22, a chegada, com a fachada de aço corten e os canteiros de lavanda; entre 14h58 e 15h09, uma taça de tinto no gramado e no terraço, com os vinhedos e a serra ao fundo; às 15h33, o almoço no Arenito; às 16h10, a harmonização com os vinhos da casa junto à janela; e, às 17h08, o terraço com a luz do fim de tarde sobre os vinhedos.
+
+Mesmo com o céu fechado, a vista dos vinhedos até a Serra do Sincorá aparece de quase todos os pontos do prédio: do gramado, do terraço e das janelas do restaurante. Três dias depois, fui à Vinícola Vaz, em Morro do Chapéu, para ver o pôr do sol entre as videiras; as duas visitas estão juntas no guia de [enoturismo na Bahia](/blog/enoturismo-na-bahia-vinicolas/).
+
 ## Vinhos de inverno no alto da serra
 
-A UVVA é um dos projetos pioneiros de vinhos finos na Chapada Diamantina. Os vinhedos ficam a cerca de 1.150 metros de altitude, segundo a vinícola, em 52 hectares com nove variedades de uva, numa fazenda da família Borré. Os primeiros vinhos foram produzidos em 2018, e a vinícola foi inaugurada em 2022.
+A UVVA é um dos projetos pioneiros de vinhos finos na Chapada Diamantina. Os vinhedos ficam a cerca de 1.150 metros de altitude, segundo a vinícola, em 52 hectares de vinhedos na Fazenda Progresso, da família Borré. Segundo a vinícola, o projeto começou em 2012; os primeiros vinhos foram produzidos em 2018, e a vinícola abriu ao público em março de 2022. Entre as uvas cultivadas estão Cabernet Sauvignon, Cabernet Franc, Petit Verdot, Chardonnay e Sauvignon Blanc.
 
 Na Chapada, o desafio é a chuva de verão, que atrapalha o amadurecimento da uva. A UVVA não detalha publicamente o manejo dos seus vinhedos. Na região, a solução mais difundida é a dupla poda, técnica adaptada pela Epamig que leva a colheita para o inverno seco, como explico no guia de [enoturismo na Bahia](/blog/enoturismo-na-bahia-vinicolas/). Entre os rótulos da casa estão os blends da trilogia Bateia, Cordel e Diamã.
 
@@ -62,7 +68,7 @@ O Arenito é o restaurante da vinícola, comandado pelo chef André Chequer, e f
 
 ![Restaurante Arenito, da Vinícola UVVA, visto de fora: salão envidraçado sob telhado de madeira, com clientes à mesa e canteiros de lavanda em primeiro plano](../../assets/blog/vinicola-uvva/vinicola-uvva-restaurante-arenito-vista-externa.jpg "wide 16/9 50%,42% | O salão envidraçado do Arenito, com vista para os vinhedos. Foto: Alan Primo")
 
-A experiência à mesa combina pratos com produtos regionais tratados de forma sofisticada e a harmonização com os rótulos da casa. No nosso almoço, o destaque foi um ragu com farofa e ervas frescas, servido sobre um creme macio, bem alinhado à proposta autoral do Arenito. Almoçar olhando para os vinhedos de onde vem o vinho da taça é o que torna o programa tão especial.
+A experiência à mesa combina pratos com produtos regionais tratados de forma sofisticada e a harmonização com os rótulos da casa. No almoço, o destaque foi um ragu com farofa e ervas frescas, servido sobre um creme macio, bem alinhado à proposta autoral do Arenito. Almoçar olhando para os vinhedos de onde vem o vinho da taça é o que torna o programa tão especial.
 
 ![Prato de cerâmica com creme claro, ragu vermelho, farofa crocante, pesto e brotos, servido à mesa do Arenito com garrafa e taças de vinho tinto e branco ao fundo](../../assets/blog/vinicola-uvva/vinicola-uvva-almoco-restaurante-arenito.jpg "4/3 50%,55% | Almoço no Arenito, harmonizado com vinhos da casa. Foto: Alan Primo")
 
@@ -80,13 +86,19 @@ Além do almoço, a vinícola oferece visitas. Na mais completa, de cerca de dua
 
 ![Mão segurando uma taça de vinho tinto com o logotipo da UVVA diante dos vinhedos e do gramado, com morros no horizonte sob céu nublado](../../assets/blog/vinicola-uvva/vinicola-uvva-taca-vinho-tinto-vinhedos.jpg "4/3 50%,50% | Uma taça de tinto da casa diante dos vinhedos. Foto: Alan Primo")
 
-| Item | Como funciona |
+| Experiência | Preço | O que inclui |
+|---|---|---|
+| Visitação | R$ 160 por pessoa | Sem tour; o valor vira crédito na loja; entradas das 10h às 12h e das 14h às 17h30 |
+| Entusiasta Sincorá | R$ 220 por pessoa | Tour panorâmico de 30 minutos e degustação de 30 minutos |
+| Experiência UVVA | R$ 310 por pessoa | Tour de 1h30 e degustação de 30 minutos |
+| Imersão Vindima | Sob consulta | Experiência ligada à colheita, com datas anunciadas pela vinícola |
+
+| Regra | Como funciona |
 |---|---|
-| Visitação simples | R$ 160 por pessoa, valor convertido em crédito na loja |
-| Dias | Terça a domingo, inclusive feriados; fechada às segundas |
-| Horários de visita | Das 10h às 12h e das 14h às 17h30 |
-| Reserva | Obrigatória, pelo site oficial |
-| Idade | Menores de 12 anos não podem entrar na propriedade |
+| Dias e horário | Terça a domingo, das 9h às 18h, inclusive feriados; fechada às segundas |
+| Reserva | Obrigatória, pelo site oficial, com pelo menos 24 horas de antecedência |
+| Pagamento | Só cartão de crédito |
+| Idade | Menores de 12 anos não entram; de 12 a 17 anos, meia-entrada com responsável |
 
 Na loja, dá para comprar os rótulos da casa para levar. A vinícola também vende pela loja online.
 
@@ -110,6 +122,10 @@ Vai degustar? Defina antes quem será o motorista da rodada ou contrate um trans
 
 *Nota de transparência: a experiência na Vinícola UVVA foi realizada e custeada integralmente por nós, de forma independente e sem qualquer vínculo comercial ou cortesia. Nossas avaliações refletem exclusivamente a experiência real vivida no local.*
 
+## Quanto tempo reservar e o que combinar
+
+Com almoço, conte meio dia: eu fiquei pouco mais de três horas sem fazer nenhum dos tours guiados, que somam de uma a duas horas à visita. A UVVA combina com o resto do sul da Chapada: [Mucugê](/blog/o-que-fazer-em-mucuge-chapada-diamantina/) fica a 25 minutos, o vilarejo de Igatu e Andaraí estão a caminho de Lençóis, e o [Poço Azul](/blog/poco-azul-chapada-diamantina/), em Nova Redenção, fica a cerca de 51 km de Mucugê. Uma opção é dormir em Mucugê, fazer o Poço Azul de manhã, no horário do feixe de sol, e deixar a vinícola para o almoço do dia seguinte. Se for fazer degustação, combine antes quem dirige na volta: a BA-142 tem trechos sem iluminação, e escurece cedo no inverno.
+
 ## Perguntas frequentes
 
 ### Precisa reservar para almoçar na Vinícola UVVA?
@@ -118,7 +134,15 @@ Sim. O restaurante Arenito funciona só com reserva prévia pelo site oficial, c
 
 ### Quanto custa visitar a Vinícola UVVA?
 
-A visitação simples custa R$ 160 por pessoa, valor que pode ser usado em compras na loja. Confirme os preços dos outros tipos de visita no site oficial.
+A visitação simples custa R$ 160 por pessoa, valor que pode ser usado em compras na loja. O tour Entusiasta Sincorá custa R$ 220, e a Experiência UVVA, R$ 310, ambos com degustação.
+
+### Quanto tempo dura a visita?
+
+A visitação simples não tem tempo fixo. O Entusiasta Sincorá dura cerca de uma hora, e a Experiência UVVA, cerca de duas, contando a degustação. Com almoço no Arenito, reserve meio dia.
+
+### Aceita Pix ou dinheiro?
+
+Segundo a vinícola, o pagamento das experiências é só no cartão de crédito.
 
 ### Pode levar crianças?
 
@@ -130,6 +154,8 @@ Acesso em novembro de 2026.
 
 - [Vinícola UVVA: visitação](https://vinicolauvva.com.br/tours/visitacao/)
 - [Vinícola UVVA: enoturismo](https://vinicolauvva.com.br/enoturismo/)
+- [Vinícola UVVA: sobre a vinícola](https://vinicolauvva.com.br/sobre-a-vinicola-uvva/)
+- [A Tarde: Vinícola UVVA abre as portas em Mucugê (março de 2022)](https://atarde.com.br/bahia/vinicola-uvva-abre-as-portas-em-mucuge-na-proxima-segunda-1188833)
 - [Vinícola UVVA: trilogia de blends](https://vinicolauvva.com.br/blog/trilogia-uvva/)
 - [Exame: os vinhos de inverno da UVVA](https://exame.com/casual/com-vinhos-de-inverno-vinicola-uvva-quer-que-a-chapada-diamantina-vire-referencia-no-setor/)
 - [Brasil de Vinhos: Arenito entre os melhores restaurantes de vinícolas do mundo](https://brasildevinhos.com.br/arenito-da-vinicola-uvva-entre-os-57-melhores-restaurantes-de-vinicolas-do-mundo-segundo-a-wine-enthusiast/)

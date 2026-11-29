@@ -38,7 +38,13 @@ draft: false
 
 A Gruta da Lapa Doce é uma das cavernas mais conhecidas da Chapada Diamantina e uma das maiores do Brasil, com mais de 40 km de galerias mapeadas. A visita tradicional é uma travessia subterrânea guiada de cerca de 850 metros, no escuro total, iluminada só por lampiões e lanternas, entre salões de teto alto e formações de calcário.
 
-Este guia explica como funciona a travessia, as regras de conservação e como encaixar a gruta num dia de passeio por Iraquara. Para planejar o restante da viagem, veja o [guia de Lençóis](/blog/o-que-fazer-em-lencois-chapada-diamantina/) e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações foram pesquisadas em novembro de 2026.** Taxas e horários mudam, por isso confirme antes de ir.
+Este guia explica como funciona a travessia, as regras de conservação e como encaixar a gruta num dia de passeio por Iraquara. Para planejar o restante da viagem, veja o [guia de Lençóis](/blog/o-que-fazer-em-lencois-chapada-diamantina/) e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações práticas foram pesquisadas em novembro de 2026.** Taxas e horários mudam, por isso confirme antes de ir.
+
+## Minha manhã na Lapa Doce
+
+Visitei a Lapa Doce na manhã de 27 de maio de 2026. As fotos vão das 10h18, no portal de acesso, às 11h38, já de volta à luz do dia, pouco mais de uma hora entre a descida da dolina e a saída da travessia. Foi o começo de um dia inteiro em Iraquara: dali segui para a Fazenda Pratinha, onde cheguei por volta das 13h15 para ver o feixe de sol da Gruta Azul.
+
+O que mais chama a atenção na descida é a escala. A dolina é um buraco enorme, com mata crescendo lá embaixo e paredões de calcário em camadas, e a boca da caverna se abre no fundo como um anfiteatro. Lá dentro, a sensação muda completamente: poucos metros depois, o grupo passa a depender só das lanternas, e cada formação aparece de repente no facho de luz. Para dar a escala dos salões, posei entre as estalactites, e mesmo assim a foto não mostra a altura real do teto.
 
 ## Uma das maiores cavernas do Brasil
 
@@ -84,23 +90,65 @@ A visita só é permitida com guia, contratado na portaria da propriedade. Ajude
 
 ![Estalactites pendendo do teto escuro da Gruta da Lapa Doce, iluminadas por lanternas que revelam um salão de calcário amarelado no meio da escuridão](../../assets/blog/gruta-da-lapa-doce/gruta-da-lapa-doce-estalactites-reflexo.jpg "4/3 50%,35% | Estalactites no escuro do salão: só as lanternas revelam as formações. Foto: Alan Primo")
 
-## Como chegar e roteiro pela região
+## Horários, preços e regras
 
-A Lapa Doce fica a cerca de 70 km de Lençóis e a 11 km do centro de Iraquara. O acesso é asfaltado pela BR-242 e pela BA-122, com um trecho final curto de estrada de terra. O valor mais recente que encontramos para a entrada é de R$ 50 por pessoa, de 2023; confirme na portaria.
+| Item | Referência |
+|---|---|
+| Horário | Segunda a sábado, das 8h às 16h30; domingo, das 8h às 12h (site oficial) |
+| Guia | Obrigatório: todos os roteiros são conduzidos por guias da gruta |
+| Duração | Os roteiros duram em média de 1 a 2 horas |
+| Agendamento | Pedido em feriados, fins de semana e alta temporada, pelo formulário ou pelo WhatsApp do site |
+| Preço | O site não publica valores. Avaliações recentes de visitantes citam de R$ 60 a R$ 80 por pessoa |
+| Crianças | Podem fazer o passeio, segundo o site |
+| Animais | Não entram na gruta, só nas áreas externas |
+| Fotos | Permitidas, sem flash direto nas formações |
+| Restaurante | Segunda a sábado, das 11h às 15h; fechado aos domingos |
 
-:::logistica
-Use tênis ou bota fechada com boa aderência: o piso alterna areia fofa com trechos irregulares e úmidos. Para aproveitar o dia em Iraquara, combine a Lapa Doce com a [Gruta da Pratinha e a Gruta Azul](/blog/gruta-da-pratinha-chapada-diamantina/), também no município, e termine o fim de tarde no [Morro do Pai Inácio](/blog/morro-do-pai-inacio-chapada-diamantina/), no caminho de volta para Lençóis.
+Leve dinheiro em espécie, que o próprio site recomenda. A visita acontece mesmo com chuva, já que quase todo o percurso é subterrâneo, e por isso a Lapa Doce é uma boa opção para um dia nublado na Chapada.
+
+:::alerta
+O site oficial diz que a acessibilidade ainda tem limitações naturais em alguns trechos: a descida da dolina tem um desnível de cerca de 70 metros, e o piso da caverna alterna areia fofa com pedras. Quem tem mobilidade reduzida deve falar com a gruta antes de ir.
 :::
+
+## O que levar
+
+- **Calçado fechado com boa aderência.** O piso alterna areia fofa, pedras e trechos úmidos.
+- **Lanterna.** Os guias levam iluminação, mas uma lanterna própria, ou a do celular com bateria cheia, ajuda a ver melhor as formações.
+- **Roupa leve e uma camada extra.** A descida da dolina é quente, e o interior da caverna é mais fresco e úmido.
+- **Água e dinheiro em espécie.**
+- **Câmera ou celular com modo noturno.** Dentro da gruta, só há a luz das lanternas; apoie o celular para evitar fotos tremidas.
+
+## Como chegar e montar o dia em Iraquara
+
+A Lapa Doce fica a cerca de 70 km de Lençóis e a cerca de 12 km da BR-242, no povoado de Lapão, em Iraquara. O acesso é asfaltado pela BR-242 e pela BA-122, com um trecho final curto de estrada de terra.
+
+O dia que eu fiz funciona bem e é o mais comum na região:
+
+1. **Manhã:** Lapa Doce, chegando cedo, perto da abertura, às 8h.
+2. **Almoço e começo da tarde:** [Gruta da Pratinha e Gruta Azul](/blog/gruta-da-pratinha-chapada-diamantina/), a poucos quilômetros, para pegar o feixe de sol da Gruta Azul.
+3. **Fim de tarde:** pôr do sol no [Morro do Pai Inácio](/blog/morro-do-pai-inacio-chapada-diamantina/), no caminho de volta para Lençóis pela BR-242.
+
+Eu tinha visto o pôr do sol do Pai Inácio na véspera, em 26 de maio. Se você só tiver um dia para Iraquara, vale encaixar os três.
+
+Quem tiver mais tempo na região pode somar outras cavernas de Iraquara, a "Cidade das Grutas", como a Torrinha, conhecida pelas formações delicadas de aragonita. Cada gruta tem acesso e regras próprios, e quase todas exigem guia local, por isso vale perguntar na portaria da Lapa Doce quais estão abertas na semana da viagem. Com duas cavernas no mesmo dia, reserve a manhã para a maior delas e deixe a outra para depois do almoço, quando o calor lá fora torna o interior fresco das grutas ainda mais agradável.
 
 ## Perguntas frequentes
 
 ### Precisa de guia na Gruta da Lapa Doce?
 
-Sim. A visita só acontece com guia, contratado na portaria da propriedade.
+Sim. Todos os roteiros são conduzidos por guias da própria gruta.
+
+### Quanto custa visitar a Gruta da Lapa Doce?
+
+O site oficial não publica a tabela. Avaliações recentes de visitantes citam de R$ 60 a R$ 80 por pessoa. Confirme pelo WhatsApp ou na portaria.
 
 ### Quanto tempo dura a visita?
 
-A travessia tradicional tem cerca de 850 metros. Os roteiros mais longos, de 2,5 km e 3 km, levam em média 1h30 e 2 horas.
+Os roteiros duram em média de 1 a 2 horas. A travessia tradicional tem cerca de 850 metros; eu fiz a descida, a travessia e a volta em pouco mais de uma hora.
+
+### Dá para visitar a Lapa Doce com chuva?
+
+Sim. Quase todo o percurso é subterrâneo, e a visita continua com chuva. Só a descida da dolina fica mais escorregadia.
 
 ### Tem claustrofobia: dá para visitar?
 
@@ -110,6 +158,8 @@ Os salões da travessia tradicional são amplos e de teto alto, mas a caverna é
 
 Acesso em novembro de 2026.
 
+- [Gruta Lapa Doce: site oficial, contato e reserva](https://grutalapadoce.com.br/contato-e-reserva/)
+- [Gruta Lapa Doce: experiências e roteiros](https://grutalapadoce.com.br/experiencias-e-roteiros/)
 - [Jornal da Chapada: Lapa Doce com mais de 40 km de galerias mapeadas](https://jornaldachapada.com.br/2026/02/26/chapada-gruta-da-lapa-doce-impressiona-com-mais-de-40-km-de-galerias-mapeadas/)
 - [Guia Chapada Diamantina: Gruta da Lapa Doce](https://www.guiachapadadiamantina.com.br/gruta-da-lapa-doce/)
 - [iChapada Diamantina: Gruta da Lapa Doce](https://www.ichapadadiamantina.com.br/iraquara/gruta-da-lapa-doce/)

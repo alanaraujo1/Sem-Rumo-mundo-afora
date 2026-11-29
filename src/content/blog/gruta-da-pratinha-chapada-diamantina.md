@@ -84,7 +84,7 @@ Leve sapatilha aquática: as margens e o acesso ao rio têm pedras lisas e irreg
 
 ## Pratinha e Gruta Azul no mesmo dia: horários, valores e logística
 
-Visitei a Fazenda Pratinha em 27 de maio de 2026. Cheguei por volta das 13h15 e fiquei até depois das 15h30. Foram pouco mais de duas horas, o bastante para o rio e para pegar o feixe de sol na Gruta Azul. Quem quiser fazer também a flutuação e almoçar com calma deve chegar mais cedo.
+Visitei a Fazenda Pratinha em 27 de maio de 2026, depois de passar a manhã na [Gruta da Lapa Doce](/blog/gruta-da-lapa-doce-chapada-diamantina/), a poucos quilômetros dali. Cheguei por volta das 13h15 e fiquei até depois das 15h30. Foram pouco mais de duas horas, o bastante para o rio e para pegar o feixe de sol na Gruta Azul. Quem quiser fazer também a flutuação e almoçar com calma deve chegar mais cedo.
 
 **A ordem que funciona.** Comece pelo rio e pela flutuação na Gruta da Pratinha, almoce na fazenda e deixe a Gruta Azul para o início da tarde. O horário mais citado para o feixe de sol é entre 14h e 15h, mas, no fim de maio, às 13h44 a luz já acendia o fundo do poço. Às 14h25, ela tinha se espalhado em manchas pela água. O feixe depende da posição do sol, por isso muda ao longo do ano. Na dúvida, chegue à Gruta Azul um pouco antes das 14h e espere.
 
@@ -112,7 +112,15 @@ A Fazenda Pratinha fica em Iraquara, a cerca de 70 a 75 km de Lençóis e a pouc
 A fazenda tem estacionamento, restaurante, cafeteria e banheiros, além das atividades opcionais, como tirolesa e foto subaquática, cobradas à parte. O roteiro clássico de um dia é visitar a Lapa Doce pela manhã, seguir para a Pratinha para almoçar, fazer a flutuação e ver a Gruta Azul no início da tarde, e fechar com o pôr do sol no [Morro do Pai Inácio](/blog/morro-do-pai-inacio-chapada-diamantina/), no caminho de volta para Lençóis.
 :::
 
+## Quanto tempo reservar
+
+Para fazer tudo com calma, conte de quatro a cinco horas na fazenda: uma hora para o rio, meia hora de flutuação, o almoço e pelo menos uma hora na Gruta Azul, esperando a luz. Somando a Lapa Doce pela manhã, como eu fiz, o dia inteiro fica em Iraquara, e o pôr do sol no [Morro do Pai Inácio](/blog/morro-do-pai-inacio-chapada-diamantina/) entra no caminho de volta a Lençóis. Fora da alta temporada, a entrada da fazenda é mais barata e o movimento é menor, o que deixa o rio e a Gruta Azul mais tranquilos.
+
 ## Perguntas frequentes
+
+### Dá para fazer a Lapa Doce e a Pratinha no mesmo dia?
+
+Sim. As duas ficam em Iraquara, a poucos quilômetros uma da outra. Faça a Lapa Doce pela manhã, que abre às 8h, e chegue à Pratinha para almoçar e ver o feixe de sol da Gruta Azul no começo da tarde.
 
 ### Pode nadar na Gruta Azul?
 

@@ -40,6 +40,12 @@ O Morro do Pai Inácio é o cartão-postal da Chapada Diamantina: uma subida cur
 
 Este guia explica como é a trilha, o que ver no platô, como aproveitar o pôr do sol com segurança e como encaixar o morro num dia de passeio. Para planejar o restante da viagem, veja o [guia de Lençóis](/blog/o-que-fazer-em-lencois-chapada-diamantina/) e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações foram pesquisadas em novembro de 2026.** Taxas e horários mudam, por isso confirme antes de ir.
 
+## Meu fim de tarde no Pai Inácio
+
+Subi o Pai Inácio em 26 de maio de 2026, no fim de um dia que tinha começado na [Cachoeira do Mosquito](/blog/cachoeira-do-mosquito-chapada-diamantina/), na mesma região. As fotos vão das 16h40, já no platô, às 17h24, quando o sol tinha acabado de sumir: uns 45 minutos lá em cima, tempo suficiente para caminhar pelas pedras, procurar um ponto de vista e esperar o pôr do sol sem pressa.
+
+Fui no fim de maio, começo da estação seca, e o céu estava aberto no horizonte, o que nem sempre acontece. Se o seu dia amanhecer nublado, vale olhar o céu a oeste no meio da tarde antes de decidir subir: com nuvens baixas no horizonte, o sol some antes de tocar a linha reta da planície.
+
 ## O cartão-postal da Chapada Diamantina
 
 O morro fica no município de Palmeiras, dentro da área do Parque Nacional da Chapada Diamantina, quase à beira da BR-242. Guias de viagem citam cerca de 1.120 metros de altitude no topo; outras fontes dão números um pouco menores, perto de 1.050 metros. No dia da nossa visita, o GPS do celular marcou entre 1.140 e 1.160 metros no platô.
@@ -84,7 +90,7 @@ Foi nessa borda que fiz uma pausa antes do pôr do sol, com a luz já dourada so
 
 ## O pôr do sol no topo
 
-O sol se põe sobre a linha reta do horizonte, sem montanhas na frente. Nos minutos finais, o céu ganha tons de laranja e as poças do platô refletem a luz. Na nossa visita, em maio, o sol tocou o horizonte por volta das 17h20.
+O sol se põe sobre a linha reta do horizonte, sem montanhas na frente. Nos minutos finais, o céu ganha tons de laranja e as poças do platô refletem a luz. Na minha visita, em 26 de maio, o sol tocou o horizonte por volta das 17h20.
 
 ![Sol se pondo na linha do horizonte, entre nuvens escuras e céu alaranjado, visto do platô rochoso do Morro do Pai Inácio, com poças d'água e arbustos em primeiro plano](../../assets/blog/morro-do-pai-inacio/por-do-sol-morro-do-pai-inacio.jpg "wide 16/9 50%,55% | O sol desce sobre o horizonte plano. Foto: Alan Primo")
 
@@ -122,6 +128,15 @@ O Morro do Pai Inácio fica em Palmeiras, às margens da BR-242, a cerca de 26 k
 O roteiro clássico de um dia saindo de Lençóis combina a [Gruta da Lapa Doce](/blog/gruta-da-lapa-doce-chapada-diamantina/) pela manhã, a [Gruta da Pratinha e a Gruta Azul](/blog/gruta-da-pratinha-chapada-diamantina/) à tarde e o pôr do sol no Pai Inácio, que fica no caminho de volta pela BR-242. Agências de Lençóis vendem esse roteiro com transporte e guia; de carro próprio, dá para fazer por conta. Veja como ele se encaixa nos outros dias no [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/).
 :::
 
+## O que levar e como se proteger
+
+- **Lanterna ou celular com bateria cheia.** Depois do pôr do sol, escurece rápido, e a descida pelos degraus de pedra é a parte que exige mais atenção.
+- **Um casaco leve.** No platô, venta, e a temperatura cai assim que o sol se põe.
+- **Água e calçado com boa aderência.** A trilha é curta, mas íngreme, com pedras soltas em alguns trechos.
+- **Dinheiro ou cartão para a taxa da portaria.**
+
+No platô, fique longe das bordas, principalmente na hora das fotos e quando começa a escurecer: não há guarda-corpo na maior parte do topo, e o vento pode surpreender. Combine com o grupo um horário para começar a descer, em vez de esperar a última luz.
+
 ## Perguntas frequentes
 
 ### Precisa de guia para subir o Morro do Pai Inácio?
@@ -131,6 +146,10 @@ Não. A trilha é curta e bem marcada, e o guia não é obrigatório. Basta paga
 ### Quanto tempo leva a subida?
 
 De 20 a 30 minutos, em ritmo tranquilo, por uma trilha de cerca de 500 metros com degraus de pedra.
+
+### Dá para ir ao Pai Inácio sem carro?
+
+Sim. As agências de Lençóis vendem o pôr do sol no Pai Inácio, geralmente no fim de um passeio pela região, com transporte de ida e volta. Também dá para combinar um táxi ou transfer, já que o morro fica na beira da BR-242, a cerca de 26 km da cidade.
 
 ### Até que horas dá para subir?
 

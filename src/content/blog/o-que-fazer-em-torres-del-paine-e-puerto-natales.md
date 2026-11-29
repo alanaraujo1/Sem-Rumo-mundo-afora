@@ -39,7 +39,7 @@ draft: false
 
 Torres del Paine foi a primeira parada da nossa viagem de carro pela Patagônia e a base mais longa do roteiro: cinco noites em Puerto Natales, de 14 a 19 de outubro de 2026. Nesse tempo, entramos no parque em quatro dias diferentes, com mirantes de carro, a trilha da Base Torres, os icebergs do Lago Grey e as estradas de rípio à beira do Lago Pehoé.
 
-Este guia detalha a logística e o que fizemos em cada dia. A viagem completa, com El Calafate, El Chaltén e Punta Arenas, está no [roteiro de 15 dias pela Patagônia chilena e argentina](/blog/roteiro-patagonia-chilena-e-argentina/). **As informações práticas foram pesquisadas em novembro de 2026.** Regras de acesso, tarifas e horários do parque mudam a cada temporada, por isso confirme antes de ir. As fontes estão no fim do artigo.
+Este guia detalha a logística e o que fizemos em cada dia. A viagem completa, com El Calafate, El Chaltén e Punta Arenas, está no [roteiro de 15 dias pela Patagônia chilena e argentina](/blog/roteiro-patagonia-chilena-e-argentina/). As fontes estão no fim do artigo.
 
 ## Resumo dos 5 dias
 

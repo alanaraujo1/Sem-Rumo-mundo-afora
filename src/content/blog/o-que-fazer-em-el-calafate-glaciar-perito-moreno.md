@@ -39,7 +39,7 @@ draft: false
 
 El Calafate foi a segunda base da nossa viagem de carro pela Patagônia: três noites, de 19 a 22 de outubro de 2026, depois de cruzar a fronteira vindo do Chile. Nesse tempo, fizemos as duas formas clássicas de ver o Glaciar Perito Moreno: um dia inteiro de barco pelo Lago Argentino, entre icebergs e glaciares, e um dia nas passarelas, de frente para a parede de gelo.
 
-Este guia mostra a logística e o que fizemos em cada dia. A parada anterior foi [Torres del Paine e Puerto Natales](/blog/o-que-fazer-em-torres-del-paine-e-puerto-natales/), e a viagem completa está no [roteiro de 15 dias pela Patagônia chilena e argentina](/blog/roteiro-patagonia-chilena-e-argentina/). **As informações práticas foram pesquisadas em novembro de 2026.** Tarifas, horários e regras do parque mudam a cada temporada, por isso confirme antes de ir. As fontes estão no fim do artigo.
+Este guia mostra a logística e o que fizemos em cada dia. A parada anterior foi [Torres del Paine e Puerto Natales](/blog/o-que-fazer-em-torres-del-paine-e-puerto-natales/), e a viagem completa está no [roteiro de 15 dias pela Patagônia chilena e argentina](/blog/roteiro-patagonia-chilena-e-argentina/). As fontes estão no fim do artigo.
 
 ## Resumo dos 3 dias
 

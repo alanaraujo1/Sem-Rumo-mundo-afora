@@ -49,7 +49,7 @@ Este guia reúne a logística, a melhor época, duas versões de roteiro e uma e
 | 4 | Lençóis e Serrano; Cachoeira da Fumaça e Morro do Pai Inácio; Poço Encantado e Poço Azul; [Gruta da Pratinha e Gruta Azul](/blog/gruta-da-pratinha-chapada-diamantina/) | Quem tem só um feriado, sem trekking e com pouca folga |
 | 5 | O [roteiro de 5 dias](#roteiro-de-5-dias), com ou sem o Vale do Pati | A primeira viagem, no ritmo certo |
 | 7 | O [roteiro de 7 dias](#roteiro-de-7-dias-com-o-vale-do-pati), com três dias no Vale do Pati e um dia reserva | Quem quer o trekking mais famoso da Chapada |
-| 10 | Os 7 dias, mais [Iraquara](/blog/gruta-da-lapa-doce-chapada-diamantina/) (Lapa Doce, Pratinha e Gruta Azul), [Mucugê](/blog/o-que-fazer-em-mucuge-chapada-diamantina/) e Igatu, e o [Pantanal Marimbus](/blog/pantanal-marimbus-chapada-diamantina/) | Quem quer ver as várias regiões da Chapada |
+| 10 | Os 7 dias, mais [Iraquara](/blog/gruta-da-lapa-doce-chapada-diamantina/) (Lapa Doce, Pratinha e Gruta Azul), [Mucugê](/blog/o-que-fazer-em-mucuge-chapada-diamantina/) e Igatu, com almoço na [Vinícola UVVA](/blog/visita-vinicola-uvva-mucuge-chapada-diamantina/), e o [Pantanal Marimbus](/blog/pantanal-marimbus-chapada-diamantina/) | Quem quer ver as várias regiões da Chapada |
 
 Sem carro, os passeios dependem dos horários das agências e dos transfers, o que deixa o roteiro menos flexível. Na época de chuva, de novembro a março, reserve um dia de folga para trilhas canceladas.
 
@@ -248,7 +248,7 @@ A entrada no Parque Nacional é gratuita, mas atrativos em áreas municipais ou 
 
 ### Quantos dias são necessários na Chapada Diamantina?
 
-Quatro dias dão para o essencial a partir de Lençóis, com pouca folga. Cinco permitem conhecer os principais atrativos sem o Vale do Pati, sete incluem o Pati sem correria, e dez somam Iraquara, Mucugê e Igatu.
+Quatro dias dão para o essencial a partir de Lençóis, com pouca folga. Cinco permitem conhecer os principais atrativos sem o Vale do Pati, sete incluem o Pati sem correria, e dez somam Iraquara, Mucugê e Igatu. Quem gosta de vinho pode acrescentar as vinícolas de altitude de Mucugê e Morro do Chapéu, reunidas no guia de [enoturismo na Bahia](/blog/enoturismo-na-bahia-vinicolas/).
 
 ### Dá para ir à Chapada Diamantina sem carro?
 

@@ -38,7 +38,7 @@ draft: false
 
 Homer fica no fim da Sterling Highway, a última cidade da estrada que cruza a Península Kenai. Chegamos de motorhome em 15 de maio de 2025, depois de ver um alce entre as árvores em Kalifornsky Beach, e passamos dois dias entre o Homer Spit, as colinas acima da cidade e a maré baixa da Bishop's Beach, onde águias-carecas procuravam comida a poucos metros de nós. Na volta, paramos em Anchor Point e em Kenai e dormimos na região de Sterling.
 
-Este guia reúne como chegar, o que fazer em Homer e no caminho, onde dormir de motorhome ou de carro e o que esperar em maio. A viagem completa está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/), e o outro lado da península, no [guia de Seward e do Exit Glacier](/blog/seward-exit-glacier-alasca/). **As informações práticas foram pesquisadas em novembro de 2026.** Campings, passeios e regras mudam a cada temporada, por isso confirme tudo antes de ir. As fontes estão no fim do artigo.
+Este guia reúne como chegar, o que fazer em Homer e no caminho, onde dormir de motorhome ou de carro e o que esperar em maio. A viagem completa está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/), e o outro lado da península, no [guia de Seward e do Exit Glacier](/blog/seward-exit-glacier-alasca/). As fontes estão no fim do artigo.
 
 ## Como chegar: a Sterling Highway
 

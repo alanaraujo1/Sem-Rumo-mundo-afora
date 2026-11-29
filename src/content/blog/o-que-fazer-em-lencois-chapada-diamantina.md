@@ -105,6 +105,22 @@ Ir a pé não significa ir sem guia. Fontes recentes indicam taxa de visitação
 
 Para um dia mais tranquilo, o passeio de canoa pelo [Pantanal Marimbus](/blog/pantanal-marimbus-chapada-diamantina/) sai da Comunidade Quilombola do Remanso, a cerca de 40 minutos de carro, e pode terminar com banho nas piscinas naturais do Rio Roncador. Passeios mais longos, como a Cachoeira da Fumaça, o Poço Azul, a [Cachoeira do Mosquito](/blog/cachoeira-do-mosquito-chapada-diamantina/) e as pinturas rupestres da [Serra das Paridas](/blog/serra-das-paridas-chapada-diamantina/), a cerca de 40 km da cidade, exigem transporte. O mesmo vale para a [Gruta da Lapa Doce](/blog/gruta-da-lapa-doce-chapada-diamantina/) e para a [Gruta da Pratinha e a Gruta Azul](/blog/gruta-da-pratinha-chapada-diamantina/), em Iraquara, a cerca de 70 km. No caminho de volta pela BR-242, a cerca de 26 km de Lençóis, o [Morro do Pai Inácio](/blog/morro-do-pai-inacio-chapada-diamantina/) é o lugar mais procurado para ver o pôr do sol. Esses passeios aparecem no [roteiro de 7 dias pela Chapada](/blog/roteiro-chapada-diamantina/#roteiro-de-7-dias-com-o-vale-do-pati).
 
+## Os passeios que fiz na região, com distâncias
+
+Na minha viagem pela Chapada, de 25 de maio a 2 de junho de 2026, os passeios se espalharam por quase toda a região. Esta lista ajuda a ver o que fica perto de Lençóis e o que pede um dia inteiro de estrada:
+
+| Data | Passeio | Distância aproximada de Lençóis |
+|---|---|---|
+| 25/05 | [Serra das Paridas](/blog/serra-das-paridas-chapada-diamantina/) | 35 a 40 km |
+| 26/05 | [Cachoeira do Mosquito](/blog/cachoeira-do-mosquito-chapada-diamantina/) e pôr do sol no [Morro do Pai Inácio](/blog/morro-do-pai-inacio-chapada-diamantina/) | 40 km e 26 km |
+| 27/05 | [Gruta da Lapa Doce](/blog/gruta-da-lapa-doce-chapada-diamantina/) e [Gruta da Pratinha e Gruta Azul](/blog/gruta-da-pratinha-chapada-diamantina/) | 70 a 75 km |
+| 28/05 | [Poço Azul](/blog/poco-azul-chapada-diamantina/) | 94 km |
+| 29/05 | [Pantanal Marimbus e Rio Roncador](/blog/pantanal-marimbus-chapada-diamantina/) | Cerca de 40 minutos de carro até o Remanso |
+| 30 e 31/05 | [Vinícola UVVA](/blog/visita-vinicola-uvva-mucuge-chapada-diamantina/) e [Mucugê](/blog/o-que-fazer-em-mucuge-chapada-diamantina/) | 146 km até Mucugê |
+| 02/06 | Vinícola Vaz, em Morro do Chapéu, no guia de [enoturismo na Bahia](/blog/enoturismo-na-bahia-vinicolas/) | Cerca de 200 km |
+
+Os passeios até uns 40 km cabem em meio dia a partir de Lençóis. Iraquara, o Poço Azul e o sul da Chapada pedem o dia inteiro, e, para Mucugê e o Poço Azul, vale considerar dormir no sul da Chapada em vez de voltar à noite pela estrada.
+
 ## Gastronomia de destaque
 
 Depois das trilhas, comer bem faz parte do programa. O polo gastronômico fica no próprio centro histórico, e boa parte das mesas ocupa a rua.

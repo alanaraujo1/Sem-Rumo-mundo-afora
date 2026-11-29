@@ -38,7 +38,13 @@ draft: false
 
 A Cachoeira do Mosquito é uma das quedas mais fotogênicas da Chapada Diamantina e uma das mais fáceis de visitar: a trilha é curta, começa num mirante com vista para o cânion e termina num poço grande, bom para banho. Fica a cerca de 40 km de Lençóis e cabe em meio dia de passeio.
 
-Este guia reúne como chegar, como é a trilha e o que levar. Para montar o restante da viagem, veja o [guia de Lençóis](/blog/o-que-fazer-em-lencois-chapada-diamantina/) e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações foram pesquisadas em novembro de 2026.** Taxas e horários mudam, por isso confirme antes de ir.
+Este guia reúne como chegar, como é a trilha e o que levar. Para montar o restante da viagem, veja o [guia de Lençóis](/blog/o-que-fazer-em-lencois-chapada-diamantina/) e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações práticas foram pesquisadas em novembro de 2026.** Taxas e horários mudam, por isso confirme antes de ir.
+
+## Como foi o meu dia na cachoeira
+
+Visitei a Cachoeira do Mosquito em 26 de maio de 2026, no segundo dia da viagem pela Chapada. Cheguei ao mirante do alto do cânion por volta das 12h, e as fotos contam o resto do passeio: às 12h07, a queda inteira vista de cima; entre 12h28 e 12h36, os lajedos e poços do rio acima da cachoeira; às 12h59, a base, com o poço e o paredão de pedra; e às 13h04, eu na beira do poço, com a névoa da queda ao fundo. Fiquei por ali até depois das 14h.
+
+Foram pouco mais de duas horas, sem pressa, e deu tempo de sobra para seguir até o [Morro do Pai Inácio](/blog/morro-do-pai-inacio-chapada-diamantina/) e ver o pôr do sol no mesmo dia. Na véspera, eu tinha visitado as pinturas rupestres da [Serra das Paridas](/blog/serra-das-paridas-chapada-diamantina/), na mesma região.
 
 ## Uma queda de 50 metros num cânion de arenito
 
@@ -56,7 +62,7 @@ A cachoeira fica dentro de uma propriedade particular, a Fazenda Santo Antônio,
 |---|---|
 | Distância de Lençóis | Cerca de 40 km |
 | Acesso | BR-242, depois estrada de terra até a Fazenda Santo Antônio |
-| Taxa de visitação | Cobrada na portaria; o valor mais recente encontrado foi R$ 60 por pessoa |
+| Taxa de visitação | Cobrada na portaria; relatos recentes citam R$ 60 a inteira e R$ 30 a meia, com crianças pequenas isentas |
 | Horário | Das 9h às 16h, segundo agências locais |
 | Guia | Não é obrigatório para a cachoeira |
 
@@ -66,7 +72,7 @@ A estrada de terra exige atenção, principalmente depois de chuvas, quando pode
 
 ### Combinar com a Serra das Paridas
 
-O [Complexo Serra das Paridas](/blog/serra-das-paridas-chapada-diamantina/), com pinturas rupestres, fica na mesma região, a cerca de 36 km de Lençóis, e as agências costumam combinar os dois passeios no mesmo dia. Nas Paridas, porém, a visita só é permitida com agência ou guia credenciado, e o voucher precisa ser comprado com antecedência em Lençóis.
+O [Complexo Serra das Paridas](/blog/serra-das-paridas-chapada-diamantina/), com pinturas rupestres, fica na mesma região, a cerca de 36 km de Lençóis, e as agências costumam combinar os dois passeios no mesmo dia. Nas Paridas, porém, o guia é obrigatório: vá com agência ou guia credenciado de Lençóis, ou contrate o guia do próprio complexo.
 
 ## A trilha e o mirante
 
@@ -83,6 +89,12 @@ Do mirante, a trilha desce até a base do cânion por uma sequência de escadas 
 ![Cachoeira do Mosquito vista do alto, caindo entre paredões de rocha cobertos de mata no fundo de um cânion verde, com a serra ao fundo sob céu claro](../../assets/blog/cachoeira-do-mosquito/cachoeira-do-mosquito-queda-no-canion.jpg "4/3 50%,58% | A queda vista do alto do cânion. Foto: Alan Primo")
 
 ![Rio de águas escuras correndo sobre lajedos rosados acima da Cachoeira do Mosquito, com tufos de capim nas pedras, mata na margem e céu azul com nuvens](../../assets/blog/cachoeira-do-mosquito/lajedo-rio-acima-cachoeira-do-mosquito.jpg "4/3 50%,62% | O rio sobre o lajedo, antes de despencar no cânion. Foto: Alan Primo")
+
+## Rio acima: os lajedos do alto do cânion
+
+Antes de descer, vale caminhar alguns minutos pelo alto, rio acima. Ali o rio corre sobre lajedos de pedra, forma pequenos poços de água escura e some na borda do cânion, onde começa a queda. É um trecho tranquilo, com vista para o vale. Eu passei por lá entre 12h28 e 12h36, antes de descer.
+
+Cuidado redobrado nesse trecho: a pedra perto da borda é lisa e, molhada, escorrega muito. Fique longe da beirada do cânion e não entre na correnteza perto do ponto onde a água despenca.
 
 ## O banho no pé da cachoeira
 
@@ -101,6 +113,12 @@ Não salte no poço: as águas escuras escondem pedras, e o leito muda com as ch
 :::
 
 ![Águas escuras do rio correndo com espuma entre pedras na base da Cachoeira do Mosquito, com paredões avermelhados e mata ao fundo sob céu azul](../../assets/blog/cachoeira-do-mosquito/cachoeira-do-mosquito-aguas-escuras-rio.jpg "wide 16/9 50%,62% | As águas escuras, cor de chá, típicas dos rios da Chapada. Foto: Alan Primo")
+
+## Melhor horário e época
+
+O volume da cachoeira depende das chuvas. Na estação chuvosa, de novembro a março, a queda fica mais forte, mas a estrada de terra também fica pior, e o rio pode subir rápido. Na seca, de maio a setembro, a estrada é mais tranquila e o poço mais calmo; no fim de maio, quando eu fui, a queda ainda tinha bastante água.
+
+Quanto ao horário, a portaria funciona das 9h às 16h, segundo agências locais. Chegue cedo, logo na abertura, se quiser a base mais vazia e mais tempo para o banho; deixe pelo menos duas horas para o mirante, o rio acima e o poço, como eu fiz.
 
 ## O que levar
 
@@ -122,6 +140,18 @@ Não é obrigatório. A trilha é curta, e a taxa é paga na portaria da fazenda
 
 De 15 a 20 minutos na descida, com mais tempo na volta, que é toda em subida. Reserve pelo menos duas horas para aproveitar o mirante e o banho.
 
+### A trilha é difícil?
+
+Não é longa: a descida do mirante até a base leva de 15 a 20 minutos, por escadas e degraus na pedra. A volta é toda em subida e cansa mais, por isso guarde água e fôlego.
+
+### Quanto custa a entrada?
+
+A taxa é cobrada na portaria da Fazenda Santo Antônio. Relatos recentes citam R$ 60 a inteira e R$ 30 a meia; confirme o valor antes de sair de Lençóis.
+
+### Tem muito mosquito na Cachoeira do Mosquito?
+
+O nome não vem do inseto. Segundo relatos locais, "mosquitos" era como os garimpeiros chamavam os diamantes muito pequenos da região. Ainda assim, leve repelente, como em qualquer trilha de mata.
+
 ### Dá para ir sem carro?
 
 Sim, com agências de Lençóis, que costumam vender o passeio junto com a Serra das Paridas e incluem o transporte.
@@ -132,6 +162,8 @@ Acesso em novembro de 2026.
 
 - [Chapada Adventure: como chegar na Cachoeira do Mosquito](https://www.chapadaadventure.com.br/como-chegar-na-cachoeira-do-mosquito/)
 - [Guia dos Trilheiros: Cachoeira do Mosquito](https://guiadostrilheiros.com.br/cachoeira-do-mosquito/)
+- [Viajando com Moisés: como é visitar a Cachoeira do Mosquito](https://viajandocommoises.com.br/cachoeira-do-mosquito/)
+- [Jornal da Chapada: a Cachoeira do Mosquito e o garimpo em Lençóis](https://jornaldachapada.com.br/2024/10/21/turismo-cachoeira-do-mosquito-impressiona-com-sua-beleza-deslumbrante-e-historia-ligada-a-ascensao-do-garimpo-em-lencois/)
 - [Um Pouquinho de Cada Lugar: a mais fotogênica da Chapada](https://umpouquinhodecadalugar.com/brasil/cachoeira-do-mosquito-a-mais-fotogenica-da-chapada-diamantina/)
 - [Click na Estrada: Cachoeira do Mosquito](http://clicknaestrada.blogspot.com/2017/05/cachoeira-do-mosquito.html)
 - [Pacote Barato: acesso à Cachoeira do Mosquito](https://pacotebarato.com.br/cachoeira-do-mosquito-beleza-natural-e-acesso-facil-na-chapada-diamantina/)

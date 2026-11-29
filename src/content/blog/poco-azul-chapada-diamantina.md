@@ -38,7 +38,17 @@ draft: false
 
 O Poço Azul é uma caverna inundada em Nova Redenção, no sul da Chapada Diamantina, com água tão transparente que dá para enxergar o fundo rochoso a mais de 20 metros de profundidade. Em parte do ano, um feixe de sol atravessa a água e pinta o poço de azul intenso. E, ao contrário do Poço Encantado, aqui você pode entrar na água e flutuar.
 
-Este guia explica quando ver o feixe de luz, como funciona a flutuação e como encaixar o passeio no roteiro. Para planejar o restante da viagem, veja o [guia de Mucugê](/blog/o-que-fazer-em-mucuge-chapada-diamantina/), a base mais próxima, e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações foram pesquisadas em novembro de 2026.** Preços e horários mudam, por isso confirme no site oficial antes de ir.
+Este guia explica quando ver o feixe de luz, como funciona a flutuação e como encaixar o passeio no roteiro. Para planejar o restante da viagem, veja o [guia de Mucugê](/blog/o-que-fazer-em-mucuge-chapada-diamantina/), a base mais próxima, e o [roteiro completo pela Chapada Diamantina](/blog/roteiro-chapada-diamantina/). **As informações práticas foram pesquisadas em novembro de 2026.** Preços e horários mudam, por isso confirme no site oficial antes de ir.
+
+## Minha visita no horário do feixe
+
+Fui ao Poço Azul em 28 de maio de 2026 e marquei a visita para o começo da tarde, porque em maio o feixe de sol começa por volta das 12h50. As fotos vão das 12h33 às 13h04. Às 12h33, o grupo anterior ainda flutuava com a água azul, mas sem o raio de sol. Às 12h47, era a minha vez na água, e às 12h49 a luz já entrava pela abertura da caverna e desenhava uma faixa clara sobre o poço.
+
+![Visitantes flutuando de colete na água azul e cristalina do Poço Azul, sob o teto de rocha alaranjada da caverna, com o corrimão de madeira do deck em primeiro plano](../../assets/blog/poco-azul/poco-azul-flutuacao-grupo-deck.jpg "4/3 50%,55% | O grupo anterior flutuando, às 12h33, antes do feixe de sol. Foto: Alan Primo")
+
+![Água azul-turquesa do Poço Azul com o fundo rochoso visível e visitantes de colete flutuando junto às paredes da caverna, vista do alto da escada do deck](../../assets/blog/poco-azul/poco-azul-flutuacao-agua-azul-caverna.jpg "4/3 50%,55% | A transparência da água, vista do deck. Foto: Alan Primo")
+
+A flutuação é curta, de 15 a 20 minutos, e o grupo inteiro fica na superfície, de colete, olhando para baixo. Com a máscara, o fundo rochoso aparece nítido, e a profundidade engana: parece que dá para tocar as pedras, mas elas estão muitos metros abaixo. Na saída, ainda vi um sagui na área do atrativo, entre um grupo e outro.
 
 ## O que torna o Poço Azul único
 
@@ -69,7 +79,7 @@ O fenômeno depende de céu aberto e não acontece em dias nublados. Na estaçã
 
 ## Como funciona a flutuação
 
-A visita é em grupos de até 14 pessoas, com horário marcado. Todos usam colete salva-vidas, máscara e snorkel, fornecidos no local. A flutuação dura de 15 a 20 minutos, e a visita completa, cerca de meia hora. O acesso até a água é por uma escadaria e por um deck de madeira.
+A visita é em grupos de até 14 pessoas, com horário marcado. Todos usam colete salva-vidas e máscara, fornecidos no local; a página principal do atrativo também cita snorkel. A flutuação dura de 15 a 20 minutos, e a visita completa, cerca de meia hora. O acesso até a água é por uma escadaria de cerca de 60 metros, com 105 degraus, e por um deck de madeira.
 
 ![Alan Primo flutuando com colete na água azul do Poço Azul, sorrindo, com as paredes de rocha da caverna ao fundo e reflexos de luz na superfície](../../assets/blog/poco-azul/alan-primo-flutuacao-poco-azul.jpg "4/3 50%,45% | Alan Primo flutuando no Poço Azul. Foto: Alan Primo")
 
@@ -91,6 +101,35 @@ O atrativo recomenda chegar pela estrada asfaltada. Os atalhos têm trechos de e
 
 No Poço Azul, você flutua. No Poço Encantado, em Itaetê, a visita é só de contemplação. Em Iraquara, a [Gruta Azul](/blog/gruta-da-pratinha-chapada-diamantina/) também é só para contemplar, enquanto a flutuação acontece na vizinha Gruta da Pratinha.
 
+## Ingresso, horário e regras
+
+| Item | Referência (site oficial) |
+|---|---|
+| Ingresso | R$ 70, comprado pelo site, com voucher enviado por e-mail; Pix ou cartão |
+| Meia-entrada | Idosos e pessoas com deficiência: compra-se a inteira, e a diferença é reembolsada depois de apresentar o documento na portaria |
+| Crianças | A partir de 5 anos pagam inteira; menores de 5 não pagam, mas entram na compra |
+| Funcionamento | Das 8h às 16h30, com horário marcado; chegue 15 minutos antes |
+| Documento | Ingresso e documento oficial com foto na recepção |
+| Chuva ou tempo nublado | Não dão direito a reembolso |
+| Cancelamento | Até 1 dia antes da visita |
+| Estrutura | Restaurante todos os dias, banheiros, estacionamento gratuito e Wi-Fi |
+
+:::dica
+**Para pegar o feixe de sol,** compre o ingresso para o horário de início do mês na tabela acima, ou um pouco depois, e acompanhe a previsão do tempo. Como tempo nublado não dá reembolso, vale reservar com poucos dias de antecedência, quando a previsão já é mais confiável.
+:::
+
+## O que levar
+
+- **Roupa de banho por baixo da roupa,** para ganhar tempo na ducha obrigatória.
+- **Toalha e uma muda de roupa seca.**
+- **Nada de protetor solar, repelente ou hidratante antes de entrar:** a ducha serve justamente para tirar esses produtos, que turvam a água.
+- **Câmera à prova d'água ou capa para o celular,** se quiser fotografar de dentro do poço.
+- **Dinheiro ou cartão para o restaurante,** se for almoçar no local.
+
+## Poço Azul e Poço Encantado no mesmo dia
+
+O Poço Encantado fica em Itaetê, a cerca de 47 km do Poço Azul, e os dois costumam ser visitados no mesmo dia, sobretudo por quem sai de Mucugê ou de Andaraí. No Poço Azul você flutua; no Encantado, a visita é só de contemplação. Como os dois funcionam com horário marcado e dependem do sol, compre os ingressos juntos e confira o horário do feixe de cada um antes de fechar a ordem das visitas. Saindo de Lençóis, a 94 km, é um dia longo de estrada, e por isso muita gente prefere dormir em Mucugê, a cerca de 51 km, e aproveitar para almoçar na [Vinícola UVVA](/blog/visita-vinicola-uvva-mucuge-chapada-diamantina/) no dia seguinte.
+
 ## Perguntas frequentes
 
 ### Quanto custa o Poço Azul?
@@ -103,13 +142,22 @@ Qualquer mês entre o fim de fevereiro e o fim de outubro, com céu aberto. De m
 
 ### Precisa saber nadar?
 
-Não. A flutuação é feita com colete salva-vidas, máscara e snorkel.
+Não. A flutuação é feita com colete salva-vidas e máscara.
+
+### E se o dia estiver nublado?
+
+O feixe de sol não aparece com céu fechado, mas a visita acontece mesmo assim, e o atrativo não reembolsa por chuva ou tempo nublado. A água continua transparente e azul.
+
+### A descida até o poço é difícil?
+
+Não, mas são cerca de 105 degraus numa escadaria de 60 metros, que precisam ser subidos de volta depois da flutuação.
 
 ## Fontes consultadas
 
 Acesso em novembro de 2026.
 
 - [Poço Azul: site oficial do atrativo](https://pocoazul.com.br/poco-azul-8871)
+- [Poço Azul: termos e condições](https://pocoazul.com.br/termos-e-condicoes)
 - [Guia Chapada Diamantina: Poço Azul](https://www.guiachapadadiamantina.com.br/poco-azul/)
 - [Guia Chapada Diamantina: Poço Azul e Poço Encantado](https://www.guiachapadadiamantina.com.br/pocos-azul-e-encantado/)
 - [Terræ Didatica (Unicamp): fósseis do Poço Azul](https://www.ige.unicamp.br/terraedidatica/v12_3/PDF12_3/Td-123-2.pdf)

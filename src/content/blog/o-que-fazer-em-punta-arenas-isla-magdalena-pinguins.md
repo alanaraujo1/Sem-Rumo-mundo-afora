@@ -39,7 +39,7 @@ draft: false
 
 Punta Arenas foi a última base da nossa viagem de carro pela Patagônia: duas noites, de 26 a 28 de outubro de 2026, à beira do Estreito de Magalhães. A cidade fechou o circuito do jeito que começou, porque foi ali que pousamos e retiramos o carro, catorze dias antes. Entre a estrada longa desde El Chaltén e o voo de volta, sobrou um dia inteiro para o passeio que muita gente faz só por causa dele: a navegação até a Isla Magdalena, a ilha dos pinguins-de-magalhães.
 
-Este guia mostra a logística e o que fizemos em cada dia. A parada anterior foi [El Chaltén e as trilhas do Fitz Roy e da Laguna Torre](/blog/o-que-fazer-em-el-chalten-trilhas-fitz-roy-laguna-torre/), e a viagem completa está no [roteiro de 15 dias pela Patagônia chilena e argentina](/blog/roteiro-patagonia-chilena-e-argentina/). **As informações práticas foram pesquisadas em novembro de 2026.** Horários, regras e temporadas mudam, por isso confirme antes de ir. As fontes estão no fim do artigo.
+Este guia mostra a logística e o que fizemos em cada dia. A parada anterior foi [El Chaltén e as trilhas do Fitz Roy e da Laguna Torre](/blog/o-que-fazer-em-el-chalten-trilhas-fitz-roy-laguna-torre/), e a viagem completa está no [roteiro de 15 dias pela Patagônia chilena e argentina](/blog/roteiro-patagonia-chilena-e-argentina/). As fontes estão no fim do artigo.
 
 ## Resumo dos 2 dias
 
