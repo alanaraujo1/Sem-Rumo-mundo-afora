@@ -7,6 +7,11 @@ import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 /** @returns {import('astro').AstroIntegration} */
+// Artigos fundidos ou removidos: a URL antiga (com e sem barra) vai direto, num único 301, para a nova.
+const MOVED = {
+  '/blog/rio-roncador-chapada-diamantina': '/blog/pantanal-marimbus-chapada-diamantina/',
+};
+
 export function trailingSlashRedirects() {
   return {
     name: 'trailing-slash-redirects',
@@ -17,11 +22,12 @@ export function trailingSlashRedirects() {
           .filter((path) => path !== '/' && path !== '/404')
           .sort()
           .map((path) => `${path} ${path}/ 301`);
+        const moved = Object.entries(MOVED).flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`]);
         writeFileSync(
           fileURLToPath(new URL('_redirects', dir)),
-          `# Gerado por src/lib/trailing-slash-redirects.mjs\n${rules.join('\n')}\n`,
+          `# Gerado por src/lib/trailing-slash-redirects.mjs\n${[...moved, ...rules].join('\n')}\n`,
         );
-        logger.info(`_redirects: ${rules.length} regras 301 (sem barra → com barra)`);
+        logger.info(`_redirects: ${rules.length} regras 301 (sem barra → com barra) e ${moved.length} de artigos movidos`);
       },
     },
   };
