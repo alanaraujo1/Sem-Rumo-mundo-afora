@@ -1,10 +1,10 @@
 ---
 title: 'Dalton Highway e Círculo Polar Ártico: como é dirigir até a milha 115 no Alasca'
-seoTitle: 'Dalton Highway até o Círculo Polar Ártico no Alasca'
-description: 'Dalton Highway até o Círculo Polar Ártico: de Fairbanks por Livengood, cascalho, combustível, Finger Mountain, onde dormir e o que as locadoras permitem.'
+seoTitle: 'Dalton Highway: guia da estrada até o Círculo Polar Ártico'
+description: 'Dalton Highway, no Alasca: 666 km de cascalho de Livengood a Deadhorse. Como ir de Fairbanks ao Círculo Polar, combustível, locadoras e onde dormir.'
 category: 'Destinos'
 pubDate: 2026-11-25
-updatedDate: 2026-11-29
+updatedDate: 2026-12-08
 author: 'Alan Primo'
 cover: '../../assets/blog/dalton-highway/placa-circulo-polar-artico-entardecer.webp'
 coverAlt: 'Placa do Círculo Polar Ártico com um grande globo azul e verde pintado entre pilares de madeira, com neve no chão e o céu do entardecer ao fundo, na milha 115 da Dalton Highway'
@@ -39,7 +39,9 @@ fichaTecnica:
 draft: false
 ---
 
-A Dalton Highway é a estrada mais isolada que dirigimos no Alasca. Saímos de Fairbanks na manhã de 8 de maio de 2025, subimos pela Elliott Highway até o começo da Dalton, cruzamos o rio Yukon, vimos o sol ainda alto às 22h na Finger Mountain e chegamos à placa do Círculo Polar Ártico, na milha 115, às 23h18. Dormimos ali, no motorhome, e voltamos no dia seguinte, com uma parada longa no rio Yukon congelado.
+A Dalton Highway é a estrada de cerca de 666 km, quase toda de cascalho, que vai do norte de Fairbanks a Deadhorse, à beira do Oceano Ártico, ao lado do Oleoduto Trans-Alasca. Na milha 115 fica a placa do Círculo Polar Ártico, o destino de quem não segue até o fim.
+
+Foi a estrada mais isolada que dirigimos no Alasca. Saímos de Fairbanks na manhã de 8 de maio de 2025, subimos pela Elliott Highway até o começo da Dalton, cruzamos o rio Yukon, vimos o sol ainda alto às 22h na Finger Mountain e chegamos à placa do Círculo Polar Ártico, na milha 115, às 23h18. Dormimos ali, no motorhome, e voltamos no dia seguinte, com uma parada longa no rio Yukon congelado.
 
 Este guia conta como foram esses dois dias e reúne o que é preciso saber para fazer o mesmo trecho: distâncias, combustível, condições da estrada em maio, regras das locadoras, pernoite e segurança. O roteiro completo da viagem está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/), e a parte prática do veículo, no [guia de viagem de motorhome no Alasca](/blog/viajar-de-motorhome-no-alasca/). No outro extremo da viagem, ao sul, ficam [Seward e o Exit Glacier](/blog/seward-exit-glacier-alasca/). **As informações práticas foram pesquisadas em novembro de 2026.** Serviços na Dalton abrem e fecham conforme a temporada, por isso confirme tudo antes de ir. As fontes estão no fim do artigo.
 

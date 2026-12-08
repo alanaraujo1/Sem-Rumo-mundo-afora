@@ -114,7 +114,7 @@ O contraste entre as regiões também impressiona. Enquanto a tundra da Dalton a
 
 ### Estradas vazias e preços menores
 
-Em maio, mirantes, estacionamentos e trilhas estavam quase vazios. No Portage Lake e no Exit Glacier, encontramos estacionamentos praticamente livres, e na Tok Cut-Off paramos em vários acostamentos ao longo do dia. A reserva do motorhome também saiu mais barata: as semanas de maio costumam ter aluguéis menores, e nós ainda reservamos com meses de antecedência numa promoção de Black Friday. Os detalhes de custo estão no [guia de quanto custa viajar para o Alasca](/blog/quanto-custa-viajar-para-o-alasca/).
+Em maio, mirantes, estacionamentos e trilhas estavam quase vazios. No Portage Lake e no [Exit Glacier](/blog/seward-exit-glacier-alasca/), encontramos estacionamentos praticamente livres, e na Tok Cut-Off paramos em vários acostamentos ao longo do dia. A reserva do motorhome também saiu mais barata: as semanas de maio costumam ter aluguéis menores, e nós ainda reservamos com meses de antecedência numa promoção de Black Friday. Os detalhes de custo estão no [guia de quanto custa viajar para o Alasca](/blog/quanto-custa-viajar-para-o-alasca/).
 
 ### A Denali Park Road aberta ao seu próprio carro
 
@@ -142,7 +142,7 @@ A estrada do Exit Glacier costuma ficar fechada aos carros até meados de maio (
 
 ### Neve e tempo instável nas passagens altas
 
-Em maio, a neve pode voltar a qualquer momento nas regiões altas. Pegamos neve no trecho alto da Parks Highway, a caminho do Denali, no Thompson Pass, antes de Valdez, e na Glenn Highway. No Thompson Pass, passamos com céu azul no dia 11 e, na volta, no dia 12, pegamos neve e neblina no mesmo trecho.
+Em maio, a neve pode voltar a qualquer momento nas regiões altas. Pegamos neve no trecho alto da Parks Highway, a caminho do Denali, no [Thompson Pass, antes de Valdez](/blog/valdez-richardson-highway-thompson-pass-alasca/), e na Glenn Highway. No Thompson Pass, passamos com céu azul no dia 11 e, na volta, no dia 12, pegamos neve e neblina no mesmo trecho.
 
 ![Alan Primo sorrindo de capuz e jaqueta escura, com flocos de neve caindo e arbustos cobertos de neve ao fundo, na Glenn Highway, em 12 de maio](../../assets/blog/melhor-epoca-alasca/alan-neve-glenn-highway.webp "4/3 50%,40% | Neve na Glenn Highway, em 12 de maio. Foto: Alan Primo")
 

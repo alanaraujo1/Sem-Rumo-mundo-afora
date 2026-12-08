@@ -1,7 +1,7 @@
 ---
 title: 'Enoturismo na Bahia: Vinícolas da Chapada Diamantina e do Vale do São Francisco'
-seoTitle: 'Enoturismo na Bahia: vinícolas que visitei e como ir'
-description: 'Enoturismo na Bahia: minha visita às vinícolas Vaz, em Morro do Chapéu, e UVVA, em Mucugê, e os vinhos tropicais do Vale do São Francisco, com preços.'
+seoTitle: 'Vinícolas na Bahia: enoturismo, preços e como visitar'
+description: 'Vinícolas na Bahia: minha visita à Vaz, em Morro do Chapéu, e à UVVA, em Mucugê, e o Vale do São Francisco. Degustações, preços e como reservar.'
 category: 'Destinos'
 pubDate: 2026-11-26
 author: 'Alan Primo'

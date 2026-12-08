@@ -1,7 +1,7 @@
 ---
 title: 'Gruta da Pratinha e Gruta Azul na Chapada Diamantina: Flutuação, Horário do Sol e Preços'
 seoTitle: 'Gruta da Pratinha e Gruta Azul na Chapada Diamantina'
-description: 'Gruta da Pratinha e Gruta Azul, em Iraquara: flutuação, horário do feixe de sol, preços, como combinar as duas no mesmo dia e roteiro com a Lapa Doce.'
+description: 'Gruta Azul e Gruta da Pratinha, em Iraquara: horário do feixe de sol, flutuação, preços e como ver as duas no mesmo dia, com a Lapa Doce.'
 category: 'Destinos'
 pubDate: 2026-11-12
 author: 'Alan Primo'
@@ -60,7 +60,7 @@ O rio nasce numa gruta, e é nela que acontece a flutuação. Paga à parte, a a
 
 ![Peixes nadando na água verde-azulada e cristalina do Rio Pratinha, em foto subaquática com a sombra de quem fotografa projetada no fundo de areia](../../assets/blog/gruta-da-pratinha/rio-pratinha-peixes-flutuacao.jpg "4/3 50%,40% | Os peixes do Rio Pratinha, vistos de dentro d'água. Foto: Alan Primo")
 
-## A Gruta Azul
+## A Gruta Azul: o feixe de sol e o melhor horário
 
 A Gruta Azul fica dentro da mesma fazenda, mas a experiência é outra. Na Gruta da Pratinha você entra na água; na Gruta Azul, a visita é só de contemplação, e não é permitido nadar. Não confunda com o [Poço Azul](/blog/poco-azul-chapada-diamantina/), em Nova Redenção, onde a flutuação é permitida. O espetáculo é o fenômeno óptico: em parte do ano, no início da tarde, um feixe de luz do sol entra pela abertura da gruta e acende o poço em tons de azul profundo. O melhor horário costuma ser entre 14h e 15h.
 

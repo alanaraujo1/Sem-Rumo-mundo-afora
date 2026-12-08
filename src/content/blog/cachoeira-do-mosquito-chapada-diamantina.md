@@ -1,9 +1,10 @@
 ---
 title: 'Cachoeira do Mosquito na Chapada Diamantina: Como Chegar, Trilha e Banho no Poço'
 seoTitle: 'Cachoeira do Mosquito: Como Chegar, Trilha e Banho no Poço'
-description: 'Guia da Cachoeira do Mosquito, perto de Lençóis: como chegar pela BR-242, taxa, trilha com mirante e escadaria, banho no poço e o que levar na mochila.'
+description: 'A Cachoeira do Mosquito fica a 40 km de Lençóis: como chegar pela BR-242, se precisa de guia, taxa, trilha de 15 a 20 minutos e banho no poço.'
 category: 'Destinos'
 pubDate: 2026-11-12
+updatedDate: 2026-12-08
 author: 'Alan Primo'
 cover: '../../assets/blog/cachoeira-do-mosquito/cachoeira-do-mosquito-base-da-queda.jpg'
 coverAlt: 'Cachoeira do Mosquito vista da base, com a queda branca descendo entre um paredão de rocha escura e paredes de arenito em camadas, sobre as pedras e o poço do cânion'
@@ -131,6 +132,10 @@ Quanto ao horário, a portaria funciona das 9h às 16h, segundo agências locais
 ![Base da Cachoeira do Mosquito com a queda envolta em névoa ao fundo, entre um paredão de arenito à esquerda e a mata à direita, e grandes blocos de pedra no rio em primeiro plano](../../assets/blog/cachoeira-do-mosquito/cachoeira-do-mosquito-paredao-e-pedras.jpg "4/3 50%,60% | Os blocos de pedra na base da queda: a sapatilha faz diferença aqui. Foto: Alan Primo")
 
 ## Perguntas frequentes
+
+### Onde fica a Cachoeira do Mosquito?
+
+Na Fazenda Santo Antônio, a cerca de 40 km de Lençóis. O acesso é pela BR-242, com um trecho final de estrada de terra até a portaria da fazenda, de onde sai a trilha.
 
 ### Precisa de guia para a Cachoeira do Mosquito?
 

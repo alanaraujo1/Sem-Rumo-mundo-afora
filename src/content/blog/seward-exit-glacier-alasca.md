@@ -1,9 +1,10 @@
 ---
-title: 'Seward e Exit Glacier: o que fazer, trilhas e como chegar pela Seward Highway'
-seoTitle: 'Seward e Exit Glacier: o que fazer e como chegar'
-description: 'Seward e Exit Glacier no Alasca: Seward Highway pelo Turnagain Arm, Portage Lake, trilhas e marcos de recuo da geleira, cidade, porto e onde dormir.'
+title: 'Exit Glacier e Seward: trilhas, recuo da geleira e como chegar pela Seward Highway'
+seoTitle: 'Exit Glacier e Seward, Alasca: trilhas e como chegar'
+description: 'Exit Glacier, no Kenai Fjords, e Seward: trilhas e marcos do recuo da geleira, acesso em maio, Seward Highway pelo Turnagain Arm e onde dormir.'
 category: 'Destinos'
 pubDate: 2026-11-25
+updatedDate: 2026-12-08
 author: 'Alan Primo'
 cover: '../../assets/blog/seward-exit-glacier/exit-glacier-entre-encostas-rochosas.webp'
 coverAlt: 'A Exit Glacier, uma língua de gelo azulado descendo entre encostas rochosas escuras e montanhas com neve, sob céu azul com nuvens finas, no Parque Nacional Kenai Fjords, perto de Seward'
@@ -37,6 +38,8 @@ draft: false
 ---
 
 Seward fica no fundo da Resurrection Bay, no fim de uma das estradas mais bonitas do Alasca, e é a porta de entrada do Parque Nacional Kenai Fjords. Chegamos de motorhome em 13 de maio de 2025, depois de um dia inteiro pela Seward Highway, com paradas no Turnagain Arm, no Portage Lake e no Exit Glacier, a única parte do parque que se alcança por estrada. Dormimos de frente para a baía e passamos o dia seguinte entre a cidade, o porto e a costa.
+
+O Exit Glacier é a única parte do Kenai Fjords que se alcança de carro: a Exit Glacier Road sai da Seward Highway na entrada da cidade e segue por cerca de 13,5 km até o centro de visitantes, de onde partem as trilhas até a geleira.
 
 Este guia reúne o caminho desde Anchorage, as trilhas do Exit Glacier, o que fazer em Seward além dos passeios de barco e onde dormir de motorhome ou de carro. A viagem completa está no [roteiro de 16 dias pelo Alasca de motorhome](/blog/roteiro-alasca-16-dias-motorhome/), e a parte prática do veículo, no [guia de viagem de motorhome no Alasca](/blog/viajar-de-motorhome-no-alasca/). No outro extremo da viagem, ao norte, fica a [Dalton Highway até o Círculo Polar Ártico](/blog/dalton-highway-circulo-polar-artico-alasca/). As fontes estão no fim do artigo.
 
@@ -82,7 +85,7 @@ Depois de Portage, a estrada sobe pelas montanhas e entra na Península Kenai. J
 
 A Seward Highway comparada às outras grandes estradas do Alasca está no guia das [5 estradas mais cênicas do Alasca](/blog/estradas-mais-cenicas-do-alasca-road-trip/).
 
-## Exit Glacier: guia prático
+## Exit Glacier: trilhas, acesso e o recuo da geleira
 
 O Exit Glacier é a única parte do Parque Nacional Kenai Fjords acessível por estrada. A Exit Glacier Road, oficialmente Herman Leirer Road, sai da Seward Highway na milha 3, já na entrada de Seward, e segue por 8,4 milhas (13,5 km) até o estacionamento do centro de visitantes. A geleira desce do Harding Icefield, o grande campo de gelo que cobre as montanhas da península.
 

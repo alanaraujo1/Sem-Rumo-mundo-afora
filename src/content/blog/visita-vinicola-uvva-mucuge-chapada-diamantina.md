@@ -1,9 +1,10 @@
 ---
 title: 'Vinícola UVVA: Como É o Almoço e a Experiência de Enoturismo na Chapada Diamantina'
-seoTitle: 'Vinícola UVVA: Almoço e Enoturismo na Chapada Diamantina'
-description: 'Como é a Vinícola UVVA, em Mucugê: almoço no restaurante Arenito, vinhos de inverno de altitude, visita à cave, regras de reserva e dicas para ir de carro.'
+seoTitle: 'Vinícola UVVA: preços, degustação e almoço em Mucugê'
+description: 'Vinícola UVVA, em Mucugê: preços da visitação e dos tours com degustação, como reservar pelo site e o almoço no restaurante Arenito.'
 category: 'Destinos'
 pubDate: 2026-11-11
+updatedDate: 2026-12-08
 author: 'Alan Primo'
 cover: '../../assets/blog/vinicola-uvva/vinicola-uvva-terraco-arquitetura-vinhedos.jpg'
 coverAlt: 'Terraço da Vinícola UVVA, em Mucugê, com a fachada de cobogós em aço corten à esquerda e os vinhedos se estendendo até o horizonte sob céu nublado com luz dourada'
@@ -135,6 +136,10 @@ Sim. O restaurante Arenito funciona só com reserva prévia pelo site oficial, c
 ### Quanto custa visitar a Vinícola UVVA?
 
 A visitação simples custa R$ 160 por pessoa, valor que pode ser usado em compras na loja. O tour Entusiasta Sincorá custa R$ 220, e a Experiência UVVA, R$ 310, ambos com degustação.
+
+### Como agendar a visita e a degustação?
+
+Pelo site oficial da vinícola, com pelo menos 24 horas de antecedência. A reserva vale para a visitação simples e para os dois tours com degustação, o Entusiasta Sincorá e a Experiência UVVA. A vinícola abre de terça a domingo, inclusive feriados, e fecha às segundas.
 
 ### Quanto tempo dura a visita?
 

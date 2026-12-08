@@ -1,7 +1,7 @@
 ---
 title: 'Valdez e Richardson Highway: geleiras, Thompson Pass e cachoeiras no Alasca'
-seoTitle: 'Valdez e Richardson Highway: Thompson Pass e geleiras'
-description: 'De Fairbanks a Valdez pela Alaska Highway, Tok Cut-Off e Richardson Highway: vulcões Wrangell, Thompson Pass, Worthington Glacier e Keystone Canyon.'
+seoTitle: 'Richardson Highway e Valdez: Thompson Pass e geleiras'
+description: 'Richardson Highway até Valdez: Thompson Pass com neve em maio, Worthington Glacier, cachoeiras do Keystone Canyon e o trajeto desde Fairbanks.'
 category: 'Destinos'
 pubDate: 2026-11-25
 author: 'Alan Primo'

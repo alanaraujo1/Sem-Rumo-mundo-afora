@@ -148,7 +148,7 @@ Se ver a montanha for prioridade, reserve mais de um dia na região e acompanhe 
 
 **Hotéis.** A maioria dos hotéis da entrada do parque fica fechada até o começo ou meados de maio. Em Healy, 11 milhas (18 km) ao norte, há hospedagem aberta o ano inteiro.
 
-Nós dormimos no motorhome na entrada do parque, na noite de 5 de maio, e no dia 6 seguimos para Fairbanks, a cerca de 120 milhas (195 km), onde chegamos depois da meia-noite. As regras gerais de pernoite estão no [guia de motorhome no Alasca](/blog/viajar-de-motorhome-no-alasca/).
+Nós dormimos no motorhome na entrada do parque, na noite de 5 de maio, e no dia 6 seguimos para Fairbanks, a cerca de 120 milhas (195 km), onde chegamos depois da meia-noite. De lá partimos, dois dias depois, para a [Dalton Highway e o Círculo Polar Ártico](/blog/dalton-highway-circulo-polar-artico-alasca/). As regras gerais de pernoite estão no [guia de motorhome no Alasca](/blog/viajar-de-motorhome-no-alasca/).
 
 ## Perguntas frequentes
 
