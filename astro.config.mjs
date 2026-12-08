@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, fontProviders } from 'astro/config';
 import { adPlugin, calloutPlugin, figurePlugin } from './src/lib/markdown-plugins.mjs';
+import { sitemapLastmod } from './src/lib/sitemap-lastmod.mjs';
 import { trailingSlashRedirects } from './src/lib/trailing-slash-redirects.mjs';
 
 export default defineConfig({
@@ -11,7 +12,8 @@ export default defineConfig({
   site: 'https://semrumomundoafora.com.br',
   trailingSlash: 'always',
   // URLs sem barra final recebem um 301 para a versão com barra (ver src/lib/trailing-slash-redirects.mjs).
-  integrations: [sitemap(), trailingSlashRedirects()],
+  // <lastmod> dos artigos vem de updatedDate (ou pubDate); ver src/lib/sitemap-lastmod.mjs.
+  integrations: [sitemap({ serialize: sitemapLastmod() }), trailingSlashRedirects()],
   // Larguras candidatas do srcset. Os padrões do Astro mais 1600 (e 360/480 para miniaturas); a de 1600 é a
   // versão em alta que o lightbox dos artigos abre sob demanda.
   image: {
