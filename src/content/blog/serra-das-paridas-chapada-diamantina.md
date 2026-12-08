@@ -4,6 +4,7 @@ seoTitle: 'Serra das Paridas: Pinturas Rupestres e Como Visitar'
 description: 'Guia da Serra das Paridas, perto de Lençóis: pinturas rupestres, como é a visita com guia, taxas, regras de preservação e roteiro com a Cachoeira do Mosquito.'
 category: 'Destinos'
 pubDate: 2026-11-12
+updatedDate: 2026-11-29
 author: 'Alan Primo'
 cover: '../../assets/blog/serra-das-paridas/serra-das-paridas-pinturas-rupestres-chapada-diamantina.jpg'
 coverAlt: 'Painel de pinturas rupestres da Serra das Paridas em vermelho e branco sobre o arenito alaranjado, com um grande grafismo geométrico de grade de pontos e zigue-zague ao lado de figuras menores'

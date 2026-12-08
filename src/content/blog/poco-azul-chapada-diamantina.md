@@ -4,6 +4,7 @@ seoTitle: 'Poço Azul na Chapada Diamantina: Flutuação e Feixe de Luz'
 description: 'Guia do Poço Azul, em Nova Redenção: como é a flutuação, quando aparece o feixe de sol, regras de conservação, como chegar e roteiro com o Poço Encantado.'
 category: 'Destinos'
 pubDate: 2026-11-12
+updatedDate: 2026-11-29
 author: 'Alan Primo'
 cover: '../../assets/blog/poco-azul/poco-azul-chapada-diamantina.jpg'
 coverAlt: 'Água azul-turquesa cristalina do Poço Azul, com rochas submersas visíveis no fundo e visitantes flutuando com colete junto às paredes da caverna, na Chapada Diamantina'

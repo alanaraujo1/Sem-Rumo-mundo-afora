@@ -4,6 +4,7 @@ seoTitle: 'Morro do Pai Inácio: trilha de 20 minutos e pôr do sol'
 description: 'Morro do Pai Inácio, em Palmeiras: trilha de 500 m até o platô, taxa de R$ 20, horário do pôr do sol, como chegar de Lençóis e a descida com lanterna.'
 category: 'Destinos'
 pubDate: 2026-11-12
+updatedDate: 2026-11-29
 author: 'Alan Primo'
 cover: '../../assets/blog/morro-do-pai-inacio/morro-do-pai-inacio-chapada-diamantina.jpg'
 coverAlt: 'Vale verde da Chapada Diamantina visto do alto do Morro do Pai Inácio, com um grande morro tabular de paredões de arenito iluminados pelo sol do fim de tarde e céu com nuvens'

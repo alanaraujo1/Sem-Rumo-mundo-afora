@@ -4,6 +4,7 @@ seoTitle: 'Gruta da Lapa Doce: Como Visitar, Travessia e Dicas'
 description: 'Guia da Gruta da Lapa Doce, em Iraquara: como é a travessia guiada, regras de conservação, como chegar de Lençóis e roteiro com Pratinha e Pai Inácio.'
 category: 'Destinos'
 pubDate: 2026-11-12
+updatedDate: 2026-11-29
 author: 'Alan Primo'
 cover: '../../assets/blog/gruta-da-lapa-doce/gruta-da-lapa-doce-chapada-diamantina.jpg'
 coverAlt: 'Salão da Gruta da Lapa Doce com uma enorme cortina de calcita alaranjada pendendo do teto, sobre formações brancas iluminadas por lanternas, na Chapada Diamantina'

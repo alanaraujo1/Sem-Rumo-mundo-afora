@@ -4,6 +4,7 @@ seoTitle: 'O Que Fazer em Lençóis: Guia da Base da Chapada Diamantina'
 description: 'Guia de Lençóis, a base da Chapada Diamantina: casario tombado, passeios a pé, onde comer, vida noturna e logística para planejar sua estadia na cidade.'
 category: 'Destinos'
 pubDate: 2026-11-05
+updatedDate: 2026-11-29
 author: 'Alan Primo'
 cover: '../../assets/blog/lencois/lencois-centro-historico-casario-bandeirolas.jpg'
 coverAlt: 'Rua de pedra no centro histórico de Lençóis, com casarões coloridos e bandeirolas de festa cruzando o céu azul entre as fachadas'
