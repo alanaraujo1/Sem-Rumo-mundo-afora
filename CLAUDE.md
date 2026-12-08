@@ -54,3 +54,18 @@ Sempre que eu pedir uma "segunda opinião", "revisão cruzada" ou "debate de pla
 3. Sintetize as sugestões do Gemini: aponte onde ele concorda ou diverge da sua análise e descarte o que contrariar este CLAUDE.md (SEO técnico, schema de frontmatter, regras de fotos e de publicação).
 4. Proponha as melhorias finais e aguarde minha aprovação antes de editar os arquivos.
 5. Se o MCP `gemini-cli` estiver indisponível, avise em vez de seguir sem a revisão.
+
+## Protocolo de Análise Cruzada entre as 3 IAs (Claude, Gemini e ChatGPT)
+Sempre que eu pedir uma "análise cruzada entre as 3 IAs" (ou citar Claude, Gemini e ChatGPT juntos para avaliar algo):
+1. Faça primeiro a sua própria análise (Claude), para ter uma base independente antes de ler as outras.
+2. Consulte o Gemini pelo MCP `gemini-cli`, seguindo todas as regras do Protocolo de Revisão com Gemini acima (modelo `gemini-3.5-flash-lite`, pedidos enxutos, nada de segredos).
+3. Consulte o ChatGPT pelo OpenAI Codex CLI (`codex`, logado com a conta do ChatGPT), rodando pelo Bash na raiz do projeto:
+   `codex exec --sandbox read-only --ephemeral -C /Users/alanaraujo/blog-viagem "<pergunta>" </dev/null`
+   - Não use MCP: o `codex-cli` 0.174.0 não tem mais o subcomando `mcp-server` (testado em 08/12/2026: `codex mcp-server` cai no CLI interativo e falha com `stdin is not a terminal`), então os parâmetros `sandbox`/`approval-policy` da antiga ferramenta MCP `codex` não existem nesta versão.
+   - Somente leitura, sempre: `--sandbox read-only` é obrigatório (testado em 08/12/2026: o Codex leu os arquivos, mas a tentativa de criar um arquivo foi bloqueada com `Operation not permitted`). O `codex exec` não pede aprovações. Nunca use `--sandbox workspace-write`, `danger-full-access`, `--approve-for-me` nem `--dangerously-bypass-approvals-and-sandbox`: o Codex só lê e opina, sem editar arquivos, rodar `git`, `npm run deploy` ou qualquer comando que altere algo.
+   - `--ephemeral` evita salvar a sessão do Codex. Use `</dev/null` para o comando não ficar esperando o terminal, e mostre só a resposta final (a saída também traz a lista de arquivos que ele leu).
+   - Mesmas regras de contexto do Gemini: objetivo resumido, caminhos dos arquivos relevantes e trechos específicos; nunca peça para ler nem envie `.env`, credenciais do GA4/gcloud ou os arquivos `~/.config/gcloud/photos-*.json`.
+4. Envie aos dois a mesma pergunta e o mesmo contexto, para a comparação ser justa.
+5. Consolide o parecer final: onde as 3 IAs concordam, onde divergem (e quem tem o melhor argumento em cada ponto), e descarte o que contrariar este CLAUDE.md (SEO técnico, schema de frontmatter, regras de fotos e de publicação).
+6. Proponha as melhorias finais e aguarde minha aprovação antes de editar os arquivos.
+7. Se o `gemini-cli` ou o `codex exec` estiver indisponível ou falhar, avise qual deles ficou de fora em vez de apresentar o parecer como se fosse das 3 IAs.
