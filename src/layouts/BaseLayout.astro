@@ -27,6 +27,9 @@ const isCurrent = (href: string) => Astro.url.pathname.startsWith(href);
   <head>
     <SEO {...seo} />
     <meta name="google-adsense-account" content="ca-pub-2816945091894214" />
+    <!-- Só verificação de propriedade na Impact (Airalo): não carrega script nem altera links.
+         A Impact exige o atributo value, que o tipo de <meta> do Astro não aceita; por isso vai como HTML literal. -->
+    <Fragment set:html={'<meta name="impact-site-verification" value="4d7f15ec-e95a-49f5-b26a-1e28c0d8b852">'} />
     <Font cssVariable="--font-display" preload />
     <ConsentMode />
   </head>
