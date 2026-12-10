@@ -1,7 +1,7 @@
 ---
 title: 'Melhor época para ir ao Alasca: mês a mês e como é viajar em maio'
-seoTitle: 'Melhor época para ir ao Alasca: mês a mês e maio'
-description: 'Melhor época para ir ao Alasca: temperaturas, horas de luz e auroras mês a mês, o que abre em cada temporada e as vantagens e os perrengues de viajar em maio.'
+seoTitle: 'Melhor época para ir ao Alasca: clima e auroras mês a mês'
+description: 'Quando ir ao Alasca: clima, horas de luz e auroras mês a mês, o que abre em cada temporada e como é viajar em maio, com os prós e os perrengues de quem foi.'
 category: 'Dicas'
 pubDate: 2026-11-26
 author: 'Alan Primo'
