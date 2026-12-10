@@ -11,7 +11,7 @@ import TableOfContents from '../../components/TableOfContents.astro';
 import { AUTHOR_NAME, tagLabel } from '../../consts';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { faqSchema } from '../../lib/faq-schema';
-import { AD_CLIENT, AD_MIN_WORDS, AD_SLOTS } from '../../lib/ads.mjs';
+import { AD_CLIENT, AD_MIN_WORDS, AD_SLOTS, ADS_APPROVED } from '../../lib/ads.mjs';
 import { formatDate, getPosts, getReadingStats } from '../../lib/posts';
 import '../../styles/article.css';
 
@@ -31,6 +31,8 @@ const faq = faqSchema(post.body, new URL(`/blog/${post.id}/`, Astro.site).href);
 const stats = getReadingStats(post.body);
 // Anúncios só em artigos longos; nos demais, o bloco do meio (posto pelo plugin de Markdown) fica oculto.
 const showAds = stats.wordCount > AD_MIN_WORDS;
+// Os blocos só aparecem depois da aprovação; o script do AdSense é carregado de qualquer forma.
+const showAdUnits = showAds && ADS_APPROVED;
 const columnClass = 'mx-auto max-w-[752px] px-4';
 // Capas verticais são recortadas em 4:3 já no build: o CSS nunca mostra mais que isso, e baixar a foto
 // inteira só para cortá-la pesa no LCP do celular. O sharp aceita posições por nome, não em porcentagem.
@@ -123,12 +125,12 @@ const coverSize =
       <div
         class:list={[
           'article-body prose prose-lg prose-stone prose-a:text-teal-700 prose-code:before:content-none prose-code:after:content-none prose-p:leading-[1.7] mt-10 max-w-none',
-          !showAds && 'ads-off',
+          !showAdUnits && 'ads-off',
         ]}
       >
         <Content />
       </div>
-      {showAds && <AdUnit slot={AD_SLOTS.articleEnd} />}
+      {showAdUnits && <AdUnit slot={AD_SLOTS.articleEnd} />}
       <div class="mt-12 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-stone-200 pt-5 text-sm">
         <p class="text-xs font-semibold tracking-[0.14em] text-stone-500 uppercase">Temas</p>
         <ul class="flex flex-wrap text-stone-700" aria-label="Temas do artigo">

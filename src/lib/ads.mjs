@@ -5,6 +5,12 @@ export const AD_CLIENT = 'ca-pub-2816945091894214';
 export const AD_SLOTS = { articleMiddle: '6061768352', articleEnd: '6115533855' };
 /** Artigos com até este número de palavras não exibem anúncios. */
 export const AD_MIN_WORDS = 800;
+/**
+ * Mude para true quando o AdSense aprovar o site. Enquanto for false, os blocos ficam ocultos, para não exibir
+ * caixas "Publicidade" vazias. O adsbygoogle.js, a meta google-adsense-account e o ads.txt continuam no ar.
+ * @type {boolean}
+ */
+export const ADS_APPROVED = false;
 
 const escape = (value) => String(value).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
